@@ -1,0 +1,1131 @@
+2026-04-11 18:54:03 | INFO     | segen.utils.logger:setup_logging:58 — Logging SEGEN inicializado.
+2026-04-11 19:09:28 | INFO     | segen.utils.logger:setup_logging:58 — Logging SEGEN inicializado.
+2026-04-11 19:09:55 | INFO     | segen.utils.logger:setup_logging:58 — Logging SEGEN inicializado.
+2026-04-11 19:11:00 | INFO     | segen.utils.logger:setup_logging:58 — Logging SEGEN inicializado.
+2026-04-11 19:11:11 | INFO     | segen.pipeline.segen_pipeline:run_single:86 — ══ Iniciando: RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf ══
+2026-04-11 19:11:11 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pdfplumber en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-11 19:11:11 | INFO     | segen.extractors.pdfplumber_extractor:extract:82 — [pdfplumber] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 12 págs · 0 chars · 0 tablas
+2026-04-11 19:11:11 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pdfplumber insuficiente (0 chars). Probando siguiente...
+2026-04-11 19:11:11 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pymupdf en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-11 19:11:11 | INFO     | segen.extractors.pymupdf_extractor:extract:82 — [pymupdf] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 0 págs con texto · 0 chars
+2026-04-11 19:11:11 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pymupdf insuficiente (0 chars). Probando siguiente...
+2026-04-11 19:11:11 | ERROR    | segen.extractors.extractor_factory:_auto_extract:69 — [auto] Ningún extractor logró texto suficiente en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-11 19:11:11 | ERROR    | segen.pipeline.segen_pipeline:run_single:95 — Extracción fallida: RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf — []
+2026-04-11 19:17:14 | INFO     | segen.utils.logger:setup_logging:58 — Logging SEGEN inicializado.
+2026-04-11 19:17:15 | INFO     | segen.pipeline.segen_pipeline:run_single:86 — ══ Iniciando: RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf ══
+2026-04-11 19:17:15 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pdfplumber en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-11 19:17:15 | INFO     | segen.extractors.pdfplumber_extractor:extract:82 — [pdfplumber] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 12 págs · 0 chars · 0 tablas
+2026-04-11 19:17:15 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pdfplumber insuficiente (0 chars). Probando siguiente...
+2026-04-11 19:17:15 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pymupdf en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-11 19:17:15 | INFO     | segen.extractors.pymupdf_extractor:extract:82 — [pymupdf] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 0 págs con texto · 0 chars
+2026-04-11 19:17:15 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pymupdf insuficiente (0 chars). Probando siguiente...
+2026-04-11 19:17:15 | ERROR    | segen.extractors.extractor_factory:_auto_extract:69 — [auto] Ningún extractor logró texto suficiente en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-11 19:17:15 | ERROR    | segen.pipeline.segen_pipeline:run_single:95 — Extracción fallida: RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf — []
+2026-04-11 19:34:58 | INFO     | segen.utils.logger:setup_logging:58 — Logging SEGEN inicializado.
+2026-04-11 19:34:59 | INFO     | segen.pipeline.segen_pipeline:run_single:86 — ══ Iniciando: RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf ══
+2026-04-11 19:34:59 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pdfplumber en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-11 19:34:59 | INFO     | segen.extractors.pdfplumber_extractor:extract:82 — [pdfplumber] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 12 págs · 0 chars · 0 tablas
+2026-04-11 19:34:59 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pdfplumber insuficiente (0 chars). Probando siguiente...
+2026-04-11 19:34:59 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pymupdf en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-11 19:34:59 | INFO     | segen.extractors.pymupdf_extractor:extract:82 — [pymupdf] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 0 págs con texto · 0 chars
+2026-04-11 19:34:59 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pymupdf insuficiente (0 chars). Probando siguiente...
+2026-04-11 19:35:00 | INFO     | segen.extractors.tesseract_extractor:extract:49 — [tesseract] Iniciando OCR en 12 paginas — puede tardar...
+2026-04-11 19:35:08 | DEBUG    | segen.extractors.tesseract_extractor:extract:66 — [tesseract] Pagina 1: 3851 chars
+2026-04-11 19:35:12 | DEBUG    | segen.extractors.tesseract_extractor:extract:66 — [tesseract] Pagina 2: 2862 chars
+2026-04-11 19:35:17 | DEBUG    | segen.extractors.tesseract_extractor:extract:66 — [tesseract] Pagina 3: 3196 chars
+2026-04-11 19:35:22 | DEBUG    | segen.extractors.tesseract_extractor:extract:66 — [tesseract] Pagina 4: 3262 chars
+2026-04-11 19:35:27 | DEBUG    | segen.extractors.tesseract_extractor:extract:66 — [tesseract] Pagina 5: 2890 chars
+2026-04-11 19:35:32 | DEBUG    | segen.extractors.tesseract_extractor:extract:66 — [tesseract] Pagina 6: 3152 chars
+2026-04-11 19:35:37 | DEBUG    | segen.extractors.tesseract_extractor:extract:66 — [tesseract] Pagina 7: 3042 chars
+2026-04-11 19:35:41 | DEBUG    | segen.extractors.tesseract_extractor:extract:66 — [tesseract] Pagina 8: 3052 chars
+2026-04-11 19:35:46 | DEBUG    | segen.extractors.tesseract_extractor:extract:66 — [tesseract] Pagina 9: 2177 chars
+2026-04-11 19:35:52 | DEBUG    | segen.extractors.tesseract_extractor:extract:66 — [tesseract] Pagina 10: 3530 chars
+2026-04-11 19:35:56 | DEBUG    | segen.extractors.tesseract_extractor:extract:66 — [tesseract] Pagina 11: 1404 chars
+2026-04-11 19:35:58 | DEBUG    | segen.extractors.tesseract_extractor:extract:66 — [tesseract] Pagina 12: 4 chars
+2026-04-11 19:35:58 | INFO     | segen.extractors.tesseract_extractor:extract:72 — [tesseract] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 12 pags con texto · 32579 chars
+2026-04-11 19:35:58 | WARNING  | segen.processors.field_parser:parse:62 — [parser] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 4 advertencias
+  · Campo requerido no encontrado: 'nombre_demandante'
+  · Campo requerido no encontrado: 'nro_sentencia'
+  · Campo requerido no encontrado: 'juzgado_nombre'
+  · No se pudo convertir 'fecha_sentencia'='03 de\nagosto de 2023' a date: Unknown string format: 03 de
+agosto de 2023
+2026-04-11 19:35:58 | DEBUG    | segen.writers.excel_writer:write:49 — [writer] Backup: extrac_segen_backup_20260411_193558.xlsx
+2026-04-11 19:35:58 | ERROR    | segen.writers.excel_writer:write:95 — [writer] Error — restaurando backup: Hoja 'Hoja1' no existe en el Excel. Hojas disponibles: VARIABLES B1
+Actualiza SEGEN_SHEET_NAME en tu .env
+2026-04-11 19:35:58 | ERROR    | segen.pipeline.segen_pipeline:run_single:119 — Error inesperado en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: Hoja 'Hoja1' no existe en el Excel. Hojas disponibles: VARIABLES B1
+Actualiza SEGEN_SHEET_NAME en tu .env
+Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+    import sys; from importlib import import_module; sys.argv = ['C:\\Users\\Acer\\AppData\\Local\\pypoetry\\Cache\\virtualenvs\\segen-xKwFoAuA-py3.13\\Scripts\\segen.cmd', 'run', '--dry-run']; sys.exit(import_module('segen.main').app())
+           │                          │              │   │                                                                                                                                        │   │    └ <function import_module at 0x0000017F741ADBC0>
+           │                          │              │   │                                                                                                                                        │   └ <built-in function exit>
+           │                          │              │   │                                                                                                                                        └ <module 'sys' (built-in)>
+           │                          │              │   └ ['C:\\Users\\Acer\\AppData\\Local\\pypoetry\\Cache\\virtualenvs\\segen-xKwFoAuA-py3.13\\Scripts\\segen.cmd', 'run', '--dry-run']
+           │                          │              └ <module 'sys' (built-in)>
+           │                          └ <function import_module at 0x0000017F741ADBC0>
+           └ <module 'sys' (built-in)>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\typer\main.py", line 321, in __call__
+    return get_command(self)(*args, **kwargs)
+           │           │      │       └ {}
+           │           │      └ ()
+           │           └ <typer.main.Typer object at 0x0000017F77B33620>
+           └ <function get_command at 0x0000017F76BF3BA0>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\click\core.py", line 1485, in __call__
+    return self.main(*args, **kwargs)
+           │    │     │       └ {}
+           │    │     └ ()
+           │    └ <function TyperGroup.main at 0x0000017F76BF0180>
+           └ <TyperGroup segen>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\typer\core.py", line 728, in main
+    return _main(
+           └ <function _main at 0x0000017F76BDB2E0>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\typer\core.py", line 197, in _main
+    rv = self.invoke(ctx)
+         │    │      └ <click.core.Context object at 0x0000017F77BE01A0>
+         │    └ <function Group.invoke at 0x0000017F761BA020>
+         └ <TyperGroup segen>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\click\core.py", line 1873, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+           │               │       │       │      └ <click.core.Context object at 0x0000017F77BCAFD0>
+           │               │       │       └ <function Command.invoke at 0x0000017F761B8E00>
+           │               │       └ <TyperCommand run>
+           │               └ <click.core.Context object at 0x0000017F77BCAFD0>
+           └ <function Group.invoke.<locals>._process_result at 0x0000017F77BE4180>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\click\core.py", line 1269, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           │   │      │    │           │   └ {'dry_run': None}
+           │   │      │    │           └ <click.core.Context object at 0x0000017F77BCAFD0>
+           │   │      │    └ <function run at 0x0000017F741ACD60>
+           │   │      └ <TyperCommand run>
+           │   └ <function Context.invoke at 0x0000017F761B8040>
+           └ <click.core.Context object at 0x0000017F77BCAFD0>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\click\core.py", line 824, in invoke
+    return callback(*args, **kwargs)
+           │         │       └ {'dry_run': None}
+           │         └ ()
+           └ <function run at 0x0000017F741ACD60>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\typer\main.py", line 703, in wrapper
+    return callback(**use_params)
+           │          └ {'dry_run': None}
+           └ <function run at 0x0000017F77BBC680>
+
+  File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\main.py", line 42, in run
+    report = pipeline.run_all(dry_run=dry_run)
+             │        │               └ None
+             │        └ <function SegenPipeline.run_all at 0x0000017F02584FE0>
+             └ <segen.pipeline.segen_pipeline.SegenPipeline object at 0x0000017F78CF6270>
+
+  File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\pipeline\segen_pipeline.py", line 67, in run_all
+    result = self.run_single(pdf, dry_run=dry_run)
+             │    │          │            └ None
+             │    │          └ WindowsPath('data/pdfs/sin_procesar/RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf')
+             │    └ <function SegenPipeline.run_single at 0x0000017F02585080>
+             └ <segen.pipeline.segen_pipeline.SegenPipeline object at 0x0000017F78CF6270>
+
+> File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\pipeline\segen_pipeline.py", line 108, in run_single
+    written = self._writer.write(record)
+              │    │       │     └ ParsedRecord(pdf_filename='RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf', fields={'resolucion_numero': '0', 'nombre_demanda...
+              │    │       └ <function ExcelWriter.write at 0x0000017F001A3B00>
+              │    └ <segen.writers.excel_writer.ExcelWriter object at 0x0000017F0252C980>
+              └ <segen.pipeline.segen_pipeline.SegenPipeline object at 0x0000017F78CF6270>
+
+  File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\writers\excel_writer.py", line 57, in write
+    raise ValueError(
+
+ValueError: Hoja 'Hoja1' no existe en el Excel. Hojas disponibles: VARIABLES B1
+Actualiza SEGEN_SHEET_NAME en tu .env
+2026-04-11 20:20:08 | INFO     | segen.utils.logger:setup_logging:58 — Logging SEGEN inicializado.
+2026-04-11 20:20:09 | INFO     | segen.pipeline.segen_pipeline:run_single:86 — ══ Iniciando: RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf ══
+2026-04-11 20:20:09 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pdfplumber en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-11 20:20:09 | INFO     | segen.extractors.pdfplumber_extractor:extract:82 — [pdfplumber] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 12 págs · 0 chars · 0 tablas
+2026-04-11 20:20:09 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pdfplumber insuficiente (0 chars). Probando siguiente...
+2026-04-11 20:20:09 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pymupdf en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-11 20:20:09 | INFO     | segen.extractors.pymupdf_extractor:extract:82 — [pymupdf] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 0 págs con texto · 0 chars
+2026-04-11 20:20:09 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pymupdf insuficiente (0 chars). Probando siguiente...
+2026-04-11 20:20:10 | INFO     | segen.extractors.tesseract_extractor:extract:49 — [tesseract] Iniciando OCR en 12 paginas — puede tardar...
+2026-04-11 20:20:16 | DEBUG    | segen.extractors.tesseract_extractor:extract:66 — [tesseract] Pagina 1: 3851 chars
+2026-04-11 20:20:21 | DEBUG    | segen.extractors.tesseract_extractor:extract:66 — [tesseract] Pagina 2: 2862 chars
+2026-04-11 20:20:28 | DEBUG    | segen.extractors.tesseract_extractor:extract:66 — [tesseract] Pagina 3: 3196 chars
+2026-04-11 20:20:34 | DEBUG    | segen.extractors.tesseract_extractor:extract:66 — [tesseract] Pagina 4: 3262 chars
+2026-04-11 20:20:41 | DEBUG    | segen.extractors.tesseract_extractor:extract:66 — [tesseract] Pagina 5: 2890 chars
+2026-04-11 20:20:47 | DEBUG    | segen.extractors.tesseract_extractor:extract:66 — [tesseract] Pagina 6: 3152 chars
+2026-04-11 20:20:53 | DEBUG    | segen.extractors.tesseract_extractor:extract:66 — [tesseract] Pagina 7: 3042 chars
+2026-04-11 20:20:59 | DEBUG    | segen.extractors.tesseract_extractor:extract:66 — [tesseract] Pagina 8: 3052 chars
+2026-04-11 20:21:03 | DEBUG    | segen.extractors.tesseract_extractor:extract:66 — [tesseract] Pagina 9: 2177 chars
+2026-04-11 20:21:09 | DEBUG    | segen.extractors.tesseract_extractor:extract:66 — [tesseract] Pagina 10: 3530 chars
+2026-04-11 20:21:12 | DEBUG    | segen.extractors.tesseract_extractor:extract:66 — [tesseract] Pagina 11: 1404 chars
+2026-04-11 20:21:14 | DEBUG    | segen.extractors.tesseract_extractor:extract:66 — [tesseract] Pagina 12: 4 chars
+2026-04-11 20:21:14 | INFO     | segen.extractors.tesseract_extractor:extract:72 — [tesseract] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 12 pags con texto · 32579 chars
+2026-04-11 20:21:14 | WARNING  | segen.processors.field_parser:parse:62 — [parser] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 4 advertencias
+  · Campo requerido no encontrado: 'nombre_demandante'
+  · Campo requerido no encontrado: 'nro_sentencia'
+  · Campo requerido no encontrado: 'juzgado_nombre'
+  · No se pudo convertir 'fecha_sentencia'='03 de\nagosto de 2023' a date: Unknown string format: 03 de
+agosto de 2023
+2026-04-11 20:21:14 | DEBUG    | segen.writers.excel_writer:write:49 — [writer] Backup: extrac_segen_backup_20260411_202114.xlsx
+2026-04-11 20:21:14 | ERROR    | segen.writers.excel_writer:write:95 — [writer] Error — restaurando backup: Hoja 'Hoja1' no existe en el Excel. Hojas disponibles: VARIABLES B1
+Actualiza SEGEN_SHEET_NAME en tu .env
+2026-04-11 20:21:14 | ERROR    | segen.pipeline.segen_pipeline:run_single:119 — Error inesperado en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: [WinError 32] El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso
+Traceback (most recent call last):
+
+  File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\writers\excel_writer.py", line 57, in write
+    raise ValueError(
+
+ValueError: Hoja 'Hoja1' no existe en el Excel. Hojas disponibles: VARIABLES B1
+Actualiza SEGEN_SHEET_NAME en tu .env
+
+
+During handling of the above exception, another exception occurred:
+
+
+Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+    import sys; from importlib import import_module; sys.argv = ['C:\\Users\\Acer\\AppData\\Local\\pypoetry\\Cache\\virtualenvs\\segen-xKwFoAuA-py3.13\\Scripts\\segen.cmd', 'run', '--dry-run']; sys.exit(import_module('segen.main').app())
+           │                          │              │   │                                                                                                                                        │   │    └ <function import_module at 0x000002144BD0DBC0>
+           │                          │              │   │                                                                                                                                        │   └ <built-in function exit>
+           │                          │              │   │                                                                                                                                        └ <module 'sys' (built-in)>
+           │                          │              │   └ ['C:\\Users\\Acer\\AppData\\Local\\pypoetry\\Cache\\virtualenvs\\segen-xKwFoAuA-py3.13\\Scripts\\segen.cmd', 'run', '--dry-run']
+           │                          │              └ <module 'sys' (built-in)>
+           │                          └ <function import_module at 0x000002144BD0DBC0>
+           └ <module 'sys' (built-in)>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\typer\main.py", line 321, in __call__
+    return get_command(self)(*args, **kwargs)
+           │           │      │       └ {}
+           │           │      └ ()
+           │           └ <typer.main.Typer object at 0x000002144F5F3620>
+           └ <function get_command at 0x000002144E6AFBA0>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\click\core.py", line 1485, in __call__
+    return self.main(*args, **kwargs)
+           │    │     │       └ {}
+           │    │     └ ()
+           │    └ <function TyperGroup.main at 0x000002144E6AC180>
+           └ <TyperGroup segen>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\typer\core.py", line 728, in main
+    return _main(
+           └ <function _main at 0x000002144E69B2E0>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\typer\core.py", line 197, in _main
+    rv = self.invoke(ctx)
+         │    │      └ <click.core.Context object at 0x000002144F6A01A0>
+         │    └ <function Group.invoke at 0x000002144DC9A020>
+         └ <TyperGroup segen>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\click\core.py", line 1873, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+           │               │       │       │      └ <click.core.Context object at 0x000002144F68AFD0>
+           │               │       │       └ <function Command.invoke at 0x000002144DC98E00>
+           │               │       └ <TyperCommand run>
+           │               └ <click.core.Context object at 0x000002144F68AFD0>
+           └ <function Group.invoke.<locals>._process_result at 0x000002144F6A4180>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\click\core.py", line 1269, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           │   │      │    │           │   └ {'dry_run': None}
+           │   │      │    │           └ <click.core.Context object at 0x000002144F68AFD0>
+           │   │      │    └ <function run at 0x000002144BD0CD60>
+           │   │      └ <TyperCommand run>
+           │   └ <function Context.invoke at 0x000002144DC98040>
+           └ <click.core.Context object at 0x000002144F68AFD0>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\click\core.py", line 824, in invoke
+    return callback(*args, **kwargs)
+           │         │       └ {'dry_run': None}
+           │         └ ()
+           └ <function run at 0x000002144BD0CD60>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\typer\main.py", line 703, in wrapper
+    return callback(**use_params)
+           │          └ {'dry_run': None}
+           └ <function run at 0x000002144F678680>
+
+  File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\main.py", line 42, in run
+    report = pipeline.run_all(dry_run=dry_run)
+             │        │               └ None
+             │        └ <function SegenPipeline.run_all at 0x000002145A028FE0>
+             └ <segen.pipeline.segen_pipeline.SegenPipeline object at 0x00000214507AA270>
+
+  File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\pipeline\segen_pipeline.py", line 67, in run_all
+    result = self.run_single(pdf, dry_run=dry_run)
+             │    │          │            └ None
+             │    │          └ WindowsPath('data/pdfs/sin_procesar/RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf')
+             │    └ <function SegenPipeline.run_single at 0x000002145A029080>
+             └ <segen.pipeline.segen_pipeline.SegenPipeline object at 0x00000214507AA270>
+
+> File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\pipeline\segen_pipeline.py", line 108, in run_single
+    written = self._writer.write(record)
+              │    │       │     └ ParsedRecord(pdf_filename='RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf', fields={'resolucion_numero': '0', 'nombre_demanda...
+              │    │       └ <function ExcelWriter.write at 0x0000021457C47B00>
+              │    └ <segen.writers.excel_writer.ExcelWriter object at 0x0000021459FC8980>
+              └ <segen.pipeline.segen_pipeline.SegenPipeline object at 0x00000214507AA270>
+
+  File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\writers\excel_writer.py", line 96, in write
+    shutil.copy2(backup_path, dataset)
+    │      │     │            └ WindowsPath('data/datasets/extrac_segen.xlsx')
+    │      │     └ WindowsPath('data/datasets/extrac_segen_backup_20260411_202114.xlsx')
+    │      └ <function copy2 at 0x000002144C0BFBA0>
+    └ <module 'shutil' from 'C:\\Users\\Acer\\miniconda3\\Lib\\shutil.py'>
+
+  File "C:\Users\Acer\miniconda3\Lib\shutil.py", line 453, in copy2
+    _winapi.CopyFile2(src_, dst_, flags)
+    │       │         │     │     └ 8
+    │       │         │     └ 'data\\datasets\\extrac_segen.xlsx'
+    │       │         └ 'data\\datasets\\extrac_segen_backup_20260411_202114.xlsx'
+    │       └ <built-in function CopyFile2>
+    └ <module '_winapi' (built-in)>
+
+PermissionError: [WinError 32] El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso
+2026-04-11 20:23:09 | INFO     | segen.utils.logger:setup_logging:58 — Logging SEGEN inicializado.
+2026-04-11 20:23:10 | INFO     | segen.pipeline.segen_pipeline:run_single:86 — ══ Iniciando: RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf ══
+2026-04-11 20:23:10 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pdfplumber en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-11 20:23:10 | INFO     | segen.extractors.pdfplumber_extractor:extract:82 — [pdfplumber] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 12 págs · 0 chars · 0 tablas
+2026-04-11 20:23:10 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pdfplumber insuficiente (0 chars). Probando siguiente...
+2026-04-11 20:23:10 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pymupdf en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-11 20:23:10 | INFO     | segen.extractors.pymupdf_extractor:extract:82 — [pymupdf] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 0 págs con texto · 0 chars
+2026-04-11 20:23:10 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pymupdf insuficiente (0 chars). Probando siguiente...
+2026-04-11 20:23:10 | INFO     | segen.extractors.tesseract_extractor:extract:49 — [tesseract] Iniciando OCR en 12 paginas — puede tardar...
+2026-04-11 20:23:16 | DEBUG    | segen.extractors.tesseract_extractor:extract:66 — [tesseract] Pagina 1: 3851 chars
+2026-04-11 20:23:21 | DEBUG    | segen.extractors.tesseract_extractor:extract:66 — [tesseract] Pagina 2: 2862 chars
+2026-04-11 20:23:25 | DEBUG    | segen.extractors.tesseract_extractor:extract:66 — [tesseract] Pagina 3: 3196 chars
+2026-04-11 20:23:30 | DEBUG    | segen.extractors.tesseract_extractor:extract:66 — [tesseract] Pagina 4: 3262 chars
+2026-04-11 20:23:34 | DEBUG    | segen.extractors.tesseract_extractor:extract:66 — [tesseract] Pagina 5: 2890 chars
+2026-04-11 20:23:39 | DEBUG    | segen.extractors.tesseract_extractor:extract:66 — [tesseract] Pagina 6: 3152 chars
+2026-04-11 20:23:43 | DEBUG    | segen.extractors.tesseract_extractor:extract:66 — [tesseract] Pagina 7: 3042 chars
+2026-04-11 20:23:48 | DEBUG    | segen.extractors.tesseract_extractor:extract:66 — [tesseract] Pagina 8: 3052 chars
+2026-04-11 20:23:54 | DEBUG    | segen.extractors.tesseract_extractor:extract:66 — [tesseract] Pagina 9: 2177 chars
+2026-04-11 20:24:00 | DEBUG    | segen.extractors.tesseract_extractor:extract:66 — [tesseract] Pagina 10: 3530 chars
+2026-04-11 20:24:03 | DEBUG    | segen.extractors.tesseract_extractor:extract:66 — [tesseract] Pagina 11: 1404 chars
+2026-04-11 20:24:05 | DEBUG    | segen.extractors.tesseract_extractor:extract:66 — [tesseract] Pagina 12: 4 chars
+2026-04-11 20:24:05 | INFO     | segen.extractors.tesseract_extractor:extract:72 — [tesseract] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 12 pags con texto · 32579 chars
+2026-04-11 20:24:05 | WARNING  | segen.processors.field_parser:parse:62 — [parser] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 4 advertencias
+  · Campo requerido no encontrado: 'nombre_demandante'
+  · Campo requerido no encontrado: 'nro_sentencia'
+  · Campo requerido no encontrado: 'juzgado_nombre'
+  · No se pudo convertir 'fecha_sentencia'='03 de\nagosto de 2023' a date: Unknown string format: 03 de
+agosto de 2023
+2026-04-11 20:24:05 | DEBUG    | segen.writers.excel_writer:write:49 — [writer] Backup: extrac_segen_backup_20260411_202405.xlsx
+2026-04-11 20:24:05 | ERROR    | segen.writers.excel_writer:write:95 — [writer] Error — restaurando backup: Hoja 'Hoja1' no existe en el Excel. Hojas disponibles: VARIABLES B1
+Actualiza SEGEN_SHEET_NAME en tu .env
+2026-04-11 20:24:05 | ERROR    | segen.pipeline.segen_pipeline:run_single:119 — Error inesperado en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: [WinError 32] El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso
+Traceback (most recent call last):
+
+  File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\writers\excel_writer.py", line 57, in write
+    raise ValueError(
+
+ValueError: Hoja 'Hoja1' no existe en el Excel. Hojas disponibles: VARIABLES B1
+Actualiza SEGEN_SHEET_NAME en tu .env
+
+
+During handling of the above exception, another exception occurred:
+
+
+Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+    import sys; from importlib import import_module; sys.argv = ['C:\\Users\\Acer\\AppData\\Local\\pypoetry\\Cache\\virtualenvs\\segen-xKwFoAuA-py3.13\\Scripts\\segen.cmd', 'run', '--dry-run']; sys.exit(import_module('segen.main').app())
+           │                          │              │   │                                                                                                                                        │   │    └ <function import_module at 0x000001251F01DBC0>
+           │                          │              │   │                                                                                                                                        │   └ <built-in function exit>
+           │                          │              │   │                                                                                                                                        └ <module 'sys' (built-in)>
+           │                          │              │   └ ['C:\\Users\\Acer\\AppData\\Local\\pypoetry\\Cache\\virtualenvs\\segen-xKwFoAuA-py3.13\\Scripts\\segen.cmd', 'run', '--dry-run']
+           │                          │              └ <module 'sys' (built-in)>
+           │                          └ <function import_module at 0x000001251F01DBC0>
+           └ <module 'sys' (built-in)>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\typer\main.py", line 321, in __call__
+    return get_command(self)(*args, **kwargs)
+           │           │      │       └ {}
+           │           │      └ ()
+           │           └ <typer.main.Typer object at 0x00000125229A3620>
+           └ <function get_command at 0x0000012521A63BA0>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\click\core.py", line 1485, in __call__
+    return self.main(*args, **kwargs)
+           │    │     │       └ {}
+           │    │     └ ()
+           │    └ <function TyperGroup.main at 0x0000012521A60180>
+           └ <TyperGroup segen>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\typer\core.py", line 728, in main
+    return _main(
+           └ <function _main at 0x0000012521A4B2E0>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\typer\core.py", line 197, in _main
+    rv = self.invoke(ctx)
+         │    │      └ <click.core.Context object at 0x0000012522A501A0>
+         │    └ <function Group.invoke at 0x000001252102A020>
+         └ <TyperGroup segen>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\click\core.py", line 1873, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+           │               │       │       │      └ <click.core.Context object at 0x0000012522A3AFD0>
+           │               │       │       └ <function Command.invoke at 0x0000012521028E00>
+           │               │       └ <TyperCommand run>
+           │               └ <click.core.Context object at 0x0000012522A3AFD0>
+           └ <function Group.invoke.<locals>._process_result at 0x0000012522A54180>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\click\core.py", line 1269, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           │   │      │    │           │   └ {'dry_run': None}
+           │   │      │    │           └ <click.core.Context object at 0x0000012522A3AFD0>
+           │   │      │    └ <function run at 0x000001251F01CD60>
+           │   │      └ <TyperCommand run>
+           │   └ <function Context.invoke at 0x0000012521028040>
+           └ <click.core.Context object at 0x0000012522A3AFD0>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\click\core.py", line 824, in invoke
+    return callback(*args, **kwargs)
+           │         │       └ {'dry_run': None}
+           │         └ ()
+           └ <function run at 0x000001251F01CD60>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\typer\main.py", line 703, in wrapper
+    return callback(**use_params)
+           │          └ {'dry_run': None}
+           └ <function run at 0x0000012522A28680>
+
+  File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\main.py", line 42, in run
+    report = pipeline.run_all(dry_run=dry_run)
+             │        │               └ None
+             │        └ <function SegenPipeline.run_all at 0x000001252D3C8FE0>
+             └ <segen.pipeline.segen_pipeline.SegenPipeline object at 0x0000012524B16270>
+
+  File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\pipeline\segen_pipeline.py", line 67, in run_all
+    result = self.run_single(pdf, dry_run=dry_run)
+             │    │          │            └ None
+             │    │          └ WindowsPath('data/pdfs/sin_procesar/RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf')
+             │    └ <function SegenPipeline.run_single at 0x000001252D3C9080>
+             └ <segen.pipeline.segen_pipeline.SegenPipeline object at 0x0000012524B16270>
+
+> File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\pipeline\segen_pipeline.py", line 108, in run_single
+    written = self._writer.write(record)
+              │    │       │     └ ParsedRecord(pdf_filename='RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf', fields={'resolucion_numero': '0', 'nombre_demanda...
+              │    │       └ <function ExcelWriter.write at 0x000001252AFE3B00>
+              │    └ <segen.writers.excel_writer.ExcelWriter object at 0x000001252D368980>
+              └ <segen.pipeline.segen_pipeline.SegenPipeline object at 0x0000012524B16270>
+
+  File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\writers\excel_writer.py", line 96, in write
+    shutil.copy2(backup_path, dataset)
+    │      │     │            └ WindowsPath('data/datasets/extrac_segen.xlsx')
+    │      │     └ WindowsPath('data/datasets/extrac_segen_backup_20260411_202405.xlsx')
+    │      └ <function copy2 at 0x000001251F3CFBA0>
+    └ <module 'shutil' from 'C:\\Users\\Acer\\miniconda3\\Lib\\shutil.py'>
+
+  File "C:\Users\Acer\miniconda3\Lib\shutil.py", line 453, in copy2
+    _winapi.CopyFile2(src_, dst_, flags)
+    │       │         │     │     └ 8
+    │       │         │     └ 'data\\datasets\\extrac_segen.xlsx'
+    │       │         └ 'data\\datasets\\extrac_segen_backup_20260411_202405.xlsx'
+    │       └ <built-in function CopyFile2>
+    └ <module '_winapi' (built-in)>
+
+PermissionError: [WinError 32] El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso
+2026-04-11 21:23:34 | INFO     | segen.utils.logger:setup_logging:58 — Logging SEGEN inicializado.
+2026-04-11 21:23:36 | INFO     | segen.pipeline.segen_pipeline:run_single:86 — ══ Iniciando: RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf ══
+2026-04-11 21:23:36 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pdfplumber en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-11 21:23:36 | INFO     | segen.extractors.pdfplumber_extractor:extract:82 — [pdfplumber] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 12 págs · 0 chars · 0 tablas
+2026-04-11 21:23:36 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pdfplumber insuficiente (0 chars). Probando siguiente...
+2026-04-11 21:23:36 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pymupdf en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-11 21:23:36 | INFO     | segen.extractors.pymupdf_extractor:extract:82 — [pymupdf] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 0 págs con texto · 0 chars
+2026-04-11 21:23:36 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pymupdf insuficiente (0 chars). Probando siguiente...
+2026-04-11 21:23:37 | INFO     | segen.extractors.tesseract_extractor:extract:61 — [tesseract] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 12 pags totales. Procesando 8 pags: [1, 2, 3, 8, 9, 10, 11, 12]
+2026-04-11 21:23:46 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 1: 3202 chars
+2026-04-11 21:23:52 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 2: 2860 chars
+2026-04-11 21:23:59 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 3: 3201 chars
+2026-04-11 21:24:05 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 8: 3045 chars
+2026-04-11 21:24:11 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 9: 2216 chars
+2026-04-11 21:24:19 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 10: 3532 chars
+2026-04-11 21:24:23 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 11: 1385 chars
+2026-04-11 21:24:25 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 12: 3 chars
+2026-04-11 21:24:25 | INFO     | segen.extractors.tesseract_extractor:extract:88 — [tesseract] OK RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 8/8 pags con texto · 19549 chars totales
+2026-04-11 21:24:25 | DEBUG    | segen.writers.excel_writer:write:49 — [writer] Backup: extrac_segen_backup_20260411_212425.xlsx
+2026-04-11 21:24:25 | INFO     | segen.writers.excel_writer:write:71 — [writer] Escribiendo en fila 2
+2026-04-11 21:24:25 | ERROR    | segen.writers.excel_writer:write:95 — [writer] Error — restaurando backup: [Errno 13] Permission denied: 'data\\datasets\\extrac_segen.xlsx'
+2026-04-11 21:24:25 | ERROR    | segen.pipeline.segen_pipeline:run_single:119 — Error inesperado en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: [WinError 32] El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso
+Traceback (most recent call last):
+
+  File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\writers\excel_writer.py", line 87, in write
+    wb.save(dataset)
+    │  │    └ WindowsPath('data/datasets/extrac_segen.xlsx')
+    │  └ <function Workbook.save at 0x000001C02B4107C0>
+    └ <openpyxl.workbook.workbook.Workbook object at 0x000001C02C3D6510>
+
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\openpyxl\workbook\workbook.py", line 386, in save
+    save_workbook(self, filename)
+    │             │     └ WindowsPath('data/datasets/extrac_segen.xlsx')
+    │             └ <openpyxl.workbook.workbook.Workbook object at 0x000001C02C3D6510>
+    └ <function save_workbook at 0x000001C02B2409A0>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\openpyxl\writer\excel.py", line 291, in save_workbook
+    archive = ZipFile(filename, 'w', ZIP_DEFLATED, allowZip64=True)
+              │       │              └ 8
+              │       └ WindowsPath('data/datasets/extrac_segen.xlsx')
+              └ <class 'zipfile.ZipFile'>
+  File "C:\Users\Acer\miniconda3\Lib\zipfile\__init__.py", line 1367, in __init__
+    self.fp = io.open(file, filemode)
+    │    │    │  │    │     └ 'wb'
+    │    │    │  │    └ 'data\\datasets\\extrac_segen.xlsx'
+    │    │    │  └ <built-in function open>
+    │    │    └ <module 'io' (frozen)>
+    │    └ None
+    └ <zipfile.ZipFile [closed]>
+
+PermissionError: [Errno 13] Permission denied: 'data\\datasets\\extrac_segen.xlsx'
+
+
+During handling of the above exception, another exception occurred:
+
+
+Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+    import sys; from importlib import import_module; sys.argv = ['C:\\Users\\Acer\\AppData\\Local\\pypoetry\\Cache\\virtualenvs\\segen-xKwFoAuA-py3.13\\Scripts\\segen.cmd', 'run', '--dry-run']; sys.exit(import_module('segen.main').app())
+           │                          │              │   │                                                                                                                                        │   │    └ <function import_module at 0x000001C01D0CDBC0>
+           │                          │              │   │                                                                                                                                        │   └ <built-in function exit>
+           │                          │              │   │                                                                                                                                        └ <module 'sys' (built-in)>
+           │                          │              │   └ ['C:\\Users\\Acer\\AppData\\Local\\pypoetry\\Cache\\virtualenvs\\segen-xKwFoAuA-py3.13\\Scripts\\segen.cmd', 'run', '--dry-run']
+           │                          │              └ <module 'sys' (built-in)>
+           │                          └ <function import_module at 0x000001C01D0CDBC0>
+           └ <module 'sys' (built-in)>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\typer\main.py", line 321, in __call__
+    return get_command(self)(*args, **kwargs)
+           │           │      │       └ {}
+           │           │      └ ()
+           │           └ <typer.main.Typer object at 0x000001C020A53620>
+           └ <function get_command at 0x000001C01FB13BA0>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\click\core.py", line 1485, in __call__
+    return self.main(*args, **kwargs)
+           │    │     │       └ {}
+           │    │     └ ()
+           │    └ <function TyperGroup.main at 0x000001C01FB10180>
+           └ <TyperGroup segen>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\typer\core.py", line 728, in main
+    return _main(
+           └ <function _main at 0x000001C01FAFB2E0>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\typer\core.py", line 197, in _main
+    rv = self.invoke(ctx)
+         │    │      └ <click.core.Context object at 0x000001C020B001A0>
+         │    └ <function Group.invoke at 0x000001C01F0DA020>
+         └ <TyperGroup segen>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\click\core.py", line 1873, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+           │               │       │       │      └ <click.core.Context object at 0x000001C020AEAFD0>
+           │               │       │       └ <function Command.invoke at 0x000001C01F0D8E00>
+           │               │       └ <TyperCommand run>
+           │               └ <click.core.Context object at 0x000001C020AEAFD0>
+           └ <function Group.invoke.<locals>._process_result at 0x000001C020B04180>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\click\core.py", line 1269, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           │   │      │    │           │   └ {'dry_run': None}
+           │   │      │    │           └ <click.core.Context object at 0x000001C020AEAFD0>
+           │   │      │    └ <function run at 0x000001C01D0CCD60>
+           │   │      └ <TyperCommand run>
+           │   └ <function Context.invoke at 0x000001C01F0D8040>
+           └ <click.core.Context object at 0x000001C020AEAFD0>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\click\core.py", line 824, in invoke
+    return callback(*args, **kwargs)
+           │         │       └ {'dry_run': None}
+           │         └ ()
+           └ <function run at 0x000001C01D0CCD60>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\typer\main.py", line 703, in wrapper
+    return callback(**use_params)
+           │          └ {'dry_run': None}
+           └ <function run at 0x000001C020AD8680>
+
+  File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\main.py", line 42, in run
+    report = pipeline.run_all(dry_run=dry_run)
+             │        │               └ None
+             │        └ <function SegenPipeline.run_all at 0x000001C02B479120>
+             └ <segen.pipeline.segen_pipeline.SegenPipeline object at 0x000001C021BF6120>
+
+  File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\pipeline\segen_pipeline.py", line 67, in run_all
+    result = self.run_single(pdf, dry_run=dry_run)
+             │    │          │            └ None
+             │    │          └ WindowsPath('data/pdfs/sin_procesar/RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf')
+             │    └ <function SegenPipeline.run_single at 0x000001C02B4791C0>
+             └ <segen.pipeline.segen_pipeline.SegenPipeline object at 0x000001C021BF6120>
+
+> File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\pipeline\segen_pipeline.py", line 108, in run_single
+    written = self._writer.write(record)
+              │    │       │     └ ParsedRecord(pdf_filename='RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf', fields={'resolucion_numero': '1516', 'nombre_dema...
+              │    │       └ <function ExcelWriter.write at 0x000001C029097C40>
+              │    └ <segen.writers.excel_writer.ExcelWriter object at 0x000001C02B418830>
+              └ <segen.pipeline.segen_pipeline.SegenPipeline object at 0x000001C021BF6120>
+
+  File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\writers\excel_writer.py", line 96, in write
+    shutil.copy2(backup_path, dataset)
+    │      │     │            └ WindowsPath('data/datasets/extrac_segen.xlsx')
+    │      │     └ WindowsPath('data/datasets/extrac_segen_backup_20260411_212425.xlsx')
+    │      └ <function copy2 at 0x000001C01D47FBA0>
+    └ <module 'shutil' from 'C:\\Users\\Acer\\miniconda3\\Lib\\shutil.py'>
+
+  File "C:\Users\Acer\miniconda3\Lib\shutil.py", line 453, in copy2
+    _winapi.CopyFile2(src_, dst_, flags)
+    │       │         │     │     └ 8
+    │       │         │     └ 'data\\datasets\\extrac_segen.xlsx'
+    │       │         └ 'data\\datasets\\extrac_segen_backup_20260411_212425.xlsx'
+    │       └ <built-in function CopyFile2>
+    └ <module '_winapi' (built-in)>
+
+PermissionError: [WinError 32] El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso
+2026-04-11 21:24:25 | INFO     | segen.pipeline.segen_pipeline:run_single:86 — ══ Iniciando: RES 02929 14 DIC 2022 T 377-S-2018.pdf ══
+2026-04-11 21:24:25 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pdfplumber en RES 02929 14 DIC 2022 T 377-S-2018.pdf
+2026-04-11 21:24:26 | INFO     | segen.extractors.pdfplumber_extractor:extract:82 — [pdfplumber] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 46 págs · 0 chars · 0 tablas
+2026-04-11 21:24:26 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pdfplumber insuficiente (0 chars). Probando siguiente...
+2026-04-11 21:24:26 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pymupdf en RES 02929 14 DIC 2022 T 377-S-2018.pdf
+2026-04-11 21:24:26 | INFO     | segen.extractors.pymupdf_extractor:extract:82 — [pymupdf] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 0 págs con texto · 0 chars
+2026-04-11 21:24:26 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pymupdf insuficiente (0 chars). Probando siguiente...
+2026-04-11 21:24:26 | INFO     | segen.extractors.tesseract_extractor:extract:61 — [tesseract] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 46 pags totales. Procesando 8 pags: [1, 2, 3, 42, 43, 44, 45, 46]
+2026-04-11 21:24:32 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 1: 2407 chars
+2026-04-11 21:24:39 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 2: 2420 chars
+2026-04-11 21:24:46 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 3: 2246 chars
+2026-04-11 21:24:55 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 42: 3266 chars
+2026-04-11 21:25:01 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 43: 2455 chars
+2026-04-11 21:25:09 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 44: 3651 chars
+2026-04-11 21:25:13 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 45: 935 chars
+2026-04-11 21:25:15 | WARNING  | segen.extractors.tesseract_extractor:extract:84 — [tesseract] Pag 46: sin texto
+2026-04-11 21:25:15 | INFO     | segen.extractors.tesseract_extractor:extract:88 — [tesseract] OK RES 02929 14 DIC 2022 T 377-S-2018.pdf: 7/8 pags con texto · 17473 chars totales
+2026-04-11 21:25:15 | WARNING  | segen.processors.field_parser:parse:70 — [parser] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 1 advertencia(s)
+  · Campo requerido no encontrado: 'fecha_sentencia'
+2026-04-11 21:25:15 | DEBUG    | segen.writers.excel_writer:write:49 — [writer] Backup: extrac_segen_backup_20260411_212515.xlsx
+2026-04-11 21:25:15 | INFO     | segen.writers.excel_writer:write:71 — [writer] Escribiendo en fila 2
+2026-04-11 21:25:15 | ERROR    | segen.writers.excel_writer:write:95 — [writer] Error — restaurando backup: [Errno 13] Permission denied: 'data\\datasets\\extrac_segen.xlsx'
+2026-04-11 21:25:15 | ERROR    | segen.pipeline.segen_pipeline:run_single:119 — Error inesperado en RES 02929 14 DIC 2022 T 377-S-2018.pdf: [WinError 32] El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso
+Traceback (most recent call last):
+
+  File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\writers\excel_writer.py", line 87, in write
+    wb.save(dataset)
+    │  │    └ WindowsPath('data/datasets/extrac_segen.xlsx')
+    │  └ <function Workbook.save at 0x000001C02B4107C0>
+    └ <openpyxl.workbook.workbook.Workbook object at 0x000001C02C45F750>
+
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\openpyxl\workbook\workbook.py", line 386, in save
+    save_workbook(self, filename)
+    │             │     └ WindowsPath('data/datasets/extrac_segen.xlsx')
+    │             └ <openpyxl.workbook.workbook.Workbook object at 0x000001C02C45F750>
+    └ <function save_workbook at 0x000001C02B2409A0>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\openpyxl\writer\excel.py", line 291, in save_workbook
+    archive = ZipFile(filename, 'w', ZIP_DEFLATED, allowZip64=True)
+              │       │              └ 8
+              │       └ WindowsPath('data/datasets/extrac_segen.xlsx')
+              └ <class 'zipfile.ZipFile'>
+  File "C:\Users\Acer\miniconda3\Lib\zipfile\__init__.py", line 1367, in __init__
+    self.fp = io.open(file, filemode)
+    │    │    │  │    │     └ 'wb'
+    │    │    │  │    └ 'data\\datasets\\extrac_segen.xlsx'
+    │    │    │  └ <built-in function open>
+    │    │    └ <module 'io' (frozen)>
+    │    └ None
+    └ <zipfile.ZipFile [closed]>
+
+PermissionError: [Errno 13] Permission denied: 'data\\datasets\\extrac_segen.xlsx'
+
+
+During handling of the above exception, another exception occurred:
+
+
+Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+    import sys; from importlib import import_module; sys.argv = ['C:\\Users\\Acer\\AppData\\Local\\pypoetry\\Cache\\virtualenvs\\segen-xKwFoAuA-py3.13\\Scripts\\segen.cmd', 'run', '--dry-run']; sys.exit(import_module('segen.main').app())
+           │                          │              │   │                                                                                                                                        │   │    └ <function import_module at 0x000001C01D0CDBC0>
+           │                          │              │   │                                                                                                                                        │   └ <built-in function exit>
+           │                          │              │   │                                                                                                                                        └ <module 'sys' (built-in)>
+           │                          │              │   └ ['C:\\Users\\Acer\\AppData\\Local\\pypoetry\\Cache\\virtualenvs\\segen-xKwFoAuA-py3.13\\Scripts\\segen.cmd', 'run', '--dry-run']
+           │                          │              └ <module 'sys' (built-in)>
+           │                          └ <function import_module at 0x000001C01D0CDBC0>
+           └ <module 'sys' (built-in)>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\typer\main.py", line 321, in __call__
+    return get_command(self)(*args, **kwargs)
+           │           │      │       └ {}
+           │           │      └ ()
+           │           └ <typer.main.Typer object at 0x000001C020A53620>
+           └ <function get_command at 0x000001C01FB13BA0>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\click\core.py", line 1485, in __call__
+    return self.main(*args, **kwargs)
+           │    │     │       └ {}
+           │    │     └ ()
+           │    └ <function TyperGroup.main at 0x000001C01FB10180>
+           └ <TyperGroup segen>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\typer\core.py", line 728, in main
+    return _main(
+           └ <function _main at 0x000001C01FAFB2E0>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\typer\core.py", line 197, in _main
+    rv = self.invoke(ctx)
+         │    │      └ <click.core.Context object at 0x000001C020B001A0>
+         │    └ <function Group.invoke at 0x000001C01F0DA020>
+         └ <TyperGroup segen>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\click\core.py", line 1873, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+           │               │       │       │      └ <click.core.Context object at 0x000001C020AEAFD0>
+           │               │       │       └ <function Command.invoke at 0x000001C01F0D8E00>
+           │               │       └ <TyperCommand run>
+           │               └ <click.core.Context object at 0x000001C020AEAFD0>
+           └ <function Group.invoke.<locals>._process_result at 0x000001C020B04180>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\click\core.py", line 1269, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           │   │      │    │           │   └ {'dry_run': None}
+           │   │      │    │           └ <click.core.Context object at 0x000001C020AEAFD0>
+           │   │      │    └ <function run at 0x000001C01D0CCD60>
+           │   │      └ <TyperCommand run>
+           │   └ <function Context.invoke at 0x000001C01F0D8040>
+           └ <click.core.Context object at 0x000001C020AEAFD0>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\click\core.py", line 824, in invoke
+    return callback(*args, **kwargs)
+           │         │       └ {'dry_run': None}
+           │         └ ()
+           └ <function run at 0x000001C01D0CCD60>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\typer\main.py", line 703, in wrapper
+    return callback(**use_params)
+           │          └ {'dry_run': None}
+           └ <function run at 0x000001C020AD8680>
+
+  File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\main.py", line 42, in run
+    report = pipeline.run_all(dry_run=dry_run)
+             │        │               └ None
+             │        └ <function SegenPipeline.run_all at 0x000001C02B479120>
+             └ <segen.pipeline.segen_pipeline.SegenPipeline object at 0x000001C021BF6120>
+
+  File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\pipeline\segen_pipeline.py", line 67, in run_all
+    result = self.run_single(pdf, dry_run=dry_run)
+             │    │          │            └ None
+             │    │          └ WindowsPath('data/pdfs/sin_procesar/RES 02929 14 DIC 2022 T 377-S-2018.pdf')
+             │    └ <function SegenPipeline.run_single at 0x000001C02B4791C0>
+             └ <segen.pipeline.segen_pipeline.SegenPipeline object at 0x000001C021BF6120>
+
+> File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\pipeline\segen_pipeline.py", line 108, in run_single
+    written = self._writer.write(record)
+              │    │       │     └ ParsedRecord(pdf_filename='RES 02929 14 DIC 2022 T 377-S-2018.pdf', fields={'resolucion_numero': '0', 'nombre_demandante': 'I...
+              │    │       └ <function ExcelWriter.write at 0x000001C029097C40>
+              │    └ <segen.writers.excel_writer.ExcelWriter object at 0x000001C02B418830>
+              └ <segen.pipeline.segen_pipeline.SegenPipeline object at 0x000001C021BF6120>
+
+  File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\writers\excel_writer.py", line 96, in write
+    shutil.copy2(backup_path, dataset)
+    │      │     │            └ WindowsPath('data/datasets/extrac_segen.xlsx')
+    │      │     └ WindowsPath('data/datasets/extrac_segen_backup_20260411_212515.xlsx')
+    │      └ <function copy2 at 0x000001C01D47FBA0>
+    └ <module 'shutil' from 'C:\\Users\\Acer\\miniconda3\\Lib\\shutil.py'>
+
+  File "C:\Users\Acer\miniconda3\Lib\shutil.py", line 453, in copy2
+    _winapi.CopyFile2(src_, dst_, flags)
+    │       │         │     │     └ 8
+    │       │         │     └ 'data\\datasets\\extrac_segen.xlsx'
+    │       │         └ 'data\\datasets\\extrac_segen_backup_20260411_212515.xlsx'
+    │       └ <built-in function CopyFile2>
+    └ <module '_winapi' (built-in)>
+
+PermissionError: [WinError 32] El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso
+2026-04-11 21:28:30 | INFO     | segen.utils.logger:setup_logging:58 — Logging SEGEN inicializado.
+2026-04-11 21:28:31 | INFO     | segen.pipeline.segen_pipeline:run_single:86 — ══ Iniciando: RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf ══
+2026-04-11 21:28:31 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pdfplumber en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-11 21:28:31 | INFO     | segen.extractors.pdfplumber_extractor:extract:82 — [pdfplumber] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 12 págs · 0 chars · 0 tablas
+2026-04-11 21:28:31 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pdfplumber insuficiente (0 chars). Probando siguiente...
+2026-04-11 21:28:31 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pymupdf en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-11 21:28:31 | INFO     | segen.extractors.pymupdf_extractor:extract:82 — [pymupdf] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 0 págs con texto · 0 chars
+2026-04-11 21:28:31 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pymupdf insuficiente (0 chars). Probando siguiente...
+2026-04-11 21:28:32 | INFO     | segen.extractors.tesseract_extractor:extract:61 — [tesseract] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 12 pags totales. Procesando 8 pags: [1, 2, 3, 8, 9, 10, 11, 12]
+2026-04-11 21:28:39 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 1: 3202 chars
+2026-04-11 21:28:45 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 2: 2860 chars
+2026-04-11 21:28:51 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 3: 3201 chars
+2026-04-11 21:28:57 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 8: 3045 chars
+2026-04-11 21:29:02 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 9: 2216 chars
+2026-04-11 21:29:09 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 10: 3532 chars
+2026-04-11 21:29:14 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 11: 1385 chars
+2026-04-11 21:29:15 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 12: 3 chars
+2026-04-11 21:29:15 | INFO     | segen.extractors.tesseract_extractor:extract:88 — [tesseract] OK RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 8/8 pags con texto · 19549 chars totales
+2026-04-11 21:29:16 | DEBUG    | segen.writers.excel_writer:write:49 — [writer] Backup: extrac_segen_backup_20260411_212916.xlsx
+2026-04-11 21:29:16 | INFO     | segen.writers.excel_writer:write:71 — [writer] Escribiendo en fila 2
+2026-04-11 21:29:16 | SUCCESS  | segen.writers.excel_writer:write:88 — [writer] ✔ Fila 2 guardada: RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-11 21:29:16 | DEBUG    | segen.writers.excel_writer:_cleanup_backups:136 — [writer] Backup eliminado: extrac_segen_backup_20260411_212916.xlsx
+2026-04-11 21:29:16 | DEBUG    | segen.utils.file_mover:move_to_processed:38 — [mover] SHA-256 origen: da3d98bfde359018… (RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf)
+2026-04-11 21:29:16 | SUCCESS  | segen.utils.file_mover:move_to_processed:59 — [mover] PDF movido correctamente → procesados/RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-11 21:29:16 | SUCCESS  | segen.pipeline.segen_pipeline:run_single:115 — ✔ Completado: RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-11 21:29:16 | INFO     | segen.pipeline.segen_pipeline:run_single:86 — ══ Iniciando: RES 02929 14 DIC 2022 T 377-S-2018.pdf ══
+2026-04-11 21:29:16 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pdfplumber en RES 02929 14 DIC 2022 T 377-S-2018.pdf
+2026-04-11 21:29:16 | INFO     | segen.extractors.pdfplumber_extractor:extract:82 — [pdfplumber] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 46 págs · 0 chars · 0 tablas
+2026-04-11 21:29:16 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pdfplumber insuficiente (0 chars). Probando siguiente...
+2026-04-11 21:29:16 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pymupdf en RES 02929 14 DIC 2022 T 377-S-2018.pdf
+2026-04-11 21:29:16 | INFO     | segen.extractors.pymupdf_extractor:extract:82 — [pymupdf] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 0 págs con texto · 0 chars
+2026-04-11 21:29:16 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pymupdf insuficiente (0 chars). Probando siguiente...
+2026-04-11 21:29:16 | INFO     | segen.extractors.tesseract_extractor:extract:61 — [tesseract] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 46 pags totales. Procesando 8 pags: [1, 2, 3, 42, 43, 44, 45, 46]
+2026-04-11 21:29:23 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 1: 2407 chars
+2026-04-11 21:29:30 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 2: 2420 chars
+2026-04-11 21:29:37 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 3: 2246 chars
+2026-04-11 21:29:45 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 42: 3266 chars
+2026-04-11 21:29:51 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 43: 2455 chars
+2026-04-11 21:29:59 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 44: 3651 chars
+2026-04-11 21:30:03 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 45: 935 chars
+2026-04-11 21:30:05 | WARNING  | segen.extractors.tesseract_extractor:extract:84 — [tesseract] Pag 46: sin texto
+2026-04-11 21:30:05 | INFO     | segen.extractors.tesseract_extractor:extract:88 — [tesseract] OK RES 02929 14 DIC 2022 T 377-S-2018.pdf: 7/8 pags con texto · 17473 chars totales
+2026-04-11 21:30:05 | WARNING  | segen.processors.field_parser:parse:70 — [parser] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 1 advertencia(s)
+  · Campo requerido no encontrado: 'fecha_sentencia'
+2026-04-11 21:30:05 | DEBUG    | segen.writers.excel_writer:write:49 — [writer] Backup: extrac_segen_backup_20260411_213005.xlsx
+2026-04-11 21:30:05 | INFO     | segen.writers.excel_writer:write:71 — [writer] Escribiendo en fila 3
+2026-04-11 21:30:05 | SUCCESS  | segen.writers.excel_writer:write:88 — [writer] ✔ Fila 3 guardada: RES 02929 14 DIC 2022 T 377-S-2018.pdf
+2026-04-11 21:30:05 | DEBUG    | segen.writers.excel_writer:_cleanup_backups:136 — [writer] Backup eliminado: extrac_segen_backup_20260411_212515.xlsx
+2026-04-11 21:30:05 | DEBUG    | segen.utils.file_mover:move_to_processed:38 — [mover] SHA-256 origen: cc23ab1f7e3bd039… (RES 02929 14 DIC 2022 T 377-S-2018.pdf)
+2026-04-11 21:30:05 | SUCCESS  | segen.utils.file_mover:move_to_processed:59 — [mover] PDF movido correctamente → procesados/RES 02929 14 DIC 2022 T 377-S-2018.pdf
+2026-04-11 21:30:05 | SUCCESS  | segen.pipeline.segen_pipeline:run_single:115 — ✔ Completado: RES 02929 14 DIC 2022 T 377-S-2018.pdf
+2026-04-11 21:42:59 | INFO     | segen.utils.logger:setup_logging:58 — Logging SEGEN inicializado.
+2026-04-11 22:29:36 | INFO     | segen.utils.logger:setup_logging:58 — Logging SEGEN inicializado.
+2026-04-11 22:29:38 | INFO     | segen.pipeline.segen_pipeline:run_single:86 — ══ Iniciando: RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf ══
+2026-04-11 22:29:38 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pdfplumber en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-11 22:29:38 | INFO     | segen.extractors.pdfplumber_extractor:extract:82 — [pdfplumber] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 12 págs · 0 chars · 0 tablas
+2026-04-11 22:29:38 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pdfplumber insuficiente (0 chars). Probando siguiente...
+2026-04-11 22:29:38 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pymupdf en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-11 22:29:38 | INFO     | segen.extractors.pymupdf_extractor:extract:82 — [pymupdf] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 0 págs con texto · 0 chars
+2026-04-11 22:29:38 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pymupdf insuficiente (0 chars). Probando siguiente...
+2026-04-11 22:29:39 | INFO     | segen.extractors.tesseract_extractor:extract:61 — [tesseract] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 12 pags totales. Procesando 6 pags: [1, 2, 9, 10, 11, 12]
+2026-04-11 22:29:47 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 1: 3202 chars
+2026-04-11 22:29:53 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 2: 2860 chars
+2026-04-11 22:29:59 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 9: 2216 chars
+2026-04-11 22:30:07 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 10: 3532 chars
+2026-04-11 22:30:11 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 11: 1385 chars
+2026-04-11 22:30:13 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 12: 3 chars
+2026-04-11 22:30:13 | INFO     | segen.extractors.tesseract_extractor:extract:88 — [tesseract] OK RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 6/6 pags con texto · 13277 chars totales
+2026-04-11 22:30:13 | DEBUG    | segen.writers.excel_writer:write:49 — [writer] Backup: extrac_segen_backup_20260411_223013.xlsx
+2026-04-11 22:30:13 | WARNING  | segen.writers.excel_writer:write:66 — [writer] Duplicado omitido: RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-11 22:30:13 | INFO     | segen.pipeline.segen_pipeline:run_single:86 — ══ Iniciando: RES 02929 14 DIC 2022 T 377-S-2018.pdf ══
+2026-04-11 22:30:13 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pdfplumber en RES 02929 14 DIC 2022 T 377-S-2018.pdf
+2026-04-11 22:30:13 | INFO     | segen.extractors.pdfplumber_extractor:extract:82 — [pdfplumber] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 46 págs · 0 chars · 0 tablas
+2026-04-11 22:30:13 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pdfplumber insuficiente (0 chars). Probando siguiente...
+2026-04-11 22:30:13 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pymupdf en RES 02929 14 DIC 2022 T 377-S-2018.pdf
+2026-04-11 22:30:13 | INFO     | segen.extractors.pymupdf_extractor:extract:82 — [pymupdf] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 0 págs con texto · 0 chars
+2026-04-11 22:30:13 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pymupdf insuficiente (0 chars). Probando siguiente...
+2026-04-11 22:30:13 | INFO     | segen.extractors.tesseract_extractor:extract:61 — [tesseract] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 46 pags totales. Procesando 6 pags: [1, 2, 43, 44, 45, 46]
+2026-04-11 22:30:20 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 1: 2407 chars
+2026-04-11 22:30:27 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 2: 2420 chars
+2026-04-11 22:30:33 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 43: 2455 chars
+2026-04-11 22:30:42 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 44: 3651 chars
+2026-04-11 22:30:46 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 45: 935 chars
+2026-04-11 22:30:48 | WARNING  | segen.extractors.tesseract_extractor:extract:84 — [tesseract] Pag 46: sin texto
+2026-04-11 22:30:48 | INFO     | segen.extractors.tesseract_extractor:extract:88 — [tesseract] OK RES 02929 14 DIC 2022 T 377-S-2018.pdf: 5/6 pags con texto · 11934 chars totales
+2026-04-11 22:30:48 | WARNING  | segen.processors.field_parser:parse:70 — [parser] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 2 advertencia(s)
+  · Campo requerido no encontrado: 'resolucion_numero'
+  · Campo requerido no encontrado: 'fecha_sentencia'
+2026-04-11 22:30:48 | DEBUG    | segen.writers.excel_writer:write:49 — [writer] Backup: extrac_segen_backup_20260411_223048.xlsx
+2026-04-11 22:30:48 | WARNING  | segen.writers.excel_writer:write:66 — [writer] Duplicado omitido: RES 02929 14 DIC 2022 T 377-S-2018.pdf
+2026-04-11 23:12:14 | INFO     | segen.utils.logger:setup_logging:58 — Logging SEGEN inicializado.
+2026-04-11 23:12:16 | INFO     | segen.pipeline.segen_pipeline:run_single:86 — ══ Iniciando: RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf ══
+2026-04-11 23:12:16 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pdfplumber en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-11 23:12:16 | INFO     | segen.extractors.pdfplumber_extractor:extract:82 — [pdfplumber] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 12 págs · 0 chars · 0 tablas
+2026-04-11 23:12:16 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pdfplumber insuficiente (0 chars). Probando siguiente...
+2026-04-11 23:12:16 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pymupdf en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-11 23:12:16 | INFO     | segen.extractors.pymupdf_extractor:extract:82 — [pymupdf] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 0 págs con texto · 0 chars
+2026-04-11 23:12:16 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pymupdf insuficiente (0 chars). Probando siguiente...
+2026-04-11 23:12:17 | INFO     | segen.extractors.tesseract_extractor:extract:61 — [tesseract] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 12 pags totales. Procesando 6 pags: [1, 2, 9, 10, 11, 12]
+2026-04-11 23:12:25 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 1: 3202 chars
+2026-04-11 23:12:31 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 2: 2860 chars
+2026-04-11 23:12:36 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 9: 2216 chars
+2026-04-11 23:12:43 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 10: 3532 chars
+2026-04-11 23:12:47 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 11: 1385 chars
+2026-04-11 23:12:49 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 12: 3 chars
+2026-04-11 23:12:49 | INFO     | segen.extractors.tesseract_extractor:extract:88 — [tesseract] OK RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 6/6 pags con texto · 13277 chars totales
+2026-04-11 23:12:49 | WARNING  | segen.processors.field_parser:parse:70 — [parser] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 1 advertencia(s)
+  · Campo requerido no encontrado: 'capital'
+2026-04-11 23:12:49 | ERROR    | segen.pipeline.segen_pipeline:run_single:119 — Error inesperado en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 'ParsedRecord' object has no attribute 'time_op'
+Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+    import sys; from importlib import import_module; sys.argv = ['C:\\Users\\Acer\\AppData\\Local\\pypoetry\\Cache\\virtualenvs\\segen-xKwFoAuA-py3.13\\Scripts\\segen.cmd', 'run', '--dry-run']; sys.exit(import_module('segen.main').app())
+           │                          │              │   │                                                                                                                                        │   │    └ <function import_module at 0x000001E5290A1BC0>
+           │                          │              │   │                                                                                                                                        │   └ <built-in function exit>
+           │                          │              │   │                                                                                                                                        └ <module 'sys' (built-in)>
+           │                          │              │   └ ['C:\\Users\\Acer\\AppData\\Local\\pypoetry\\Cache\\virtualenvs\\segen-xKwFoAuA-py3.13\\Scripts\\segen.cmd', 'run', '--dry-run']
+           │                          │              └ <module 'sys' (built-in)>
+           │                          └ <function import_module at 0x000001E5290A1BC0>
+           └ <module 'sys' (built-in)>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\typer\main.py", line 321, in __call__
+    return get_command(self)(*args, **kwargs)
+           │           │      │       └ {}
+           │           │      └ ()
+           │           └ <typer.main.Typer object at 0x000001E52C9B7620>
+           └ <function get_command at 0x000001E52BA73BA0>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\click\core.py", line 1485, in __call__
+    return self.main(*args, **kwargs)
+           │    │     │       └ {}
+           │    │     └ ()
+           │    └ <function TyperGroup.main at 0x000001E52BA70180>
+           └ <TyperGroup segen>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\typer\core.py", line 728, in main
+    return _main(
+           └ <function _main at 0x000001E52BA5B2E0>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\typer\core.py", line 197, in _main
+    rv = self.invoke(ctx)
+         │    │      └ <click.core.Context object at 0x000001E52CA601A0>
+         │    └ <function Group.invoke at 0x000001E52B03A020>
+         └ <TyperGroup segen>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\click\core.py", line 1873, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+           │               │       │       │      └ <click.core.Context object at 0x000001E52CA4AFD0>
+           │               │       │       └ <function Command.invoke at 0x000001E52B038E00>
+           │               │       └ <TyperCommand run>
+           │               └ <click.core.Context object at 0x000001E52CA4AFD0>
+           └ <function Group.invoke.<locals>._process_result at 0x000001E52CA64180>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\click\core.py", line 1269, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           │   │      │    │           │   └ {'dry_run': None}
+           │   │      │    │           └ <click.core.Context object at 0x000001E52CA4AFD0>
+           │   │      │    └ <function run at 0x000001E5290A0D60>
+           │   │      └ <TyperCommand run>
+           │   └ <function Context.invoke at 0x000001E52B038040>
+           └ <click.core.Context object at 0x000001E52CA4AFD0>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\click\core.py", line 824, in invoke
+    return callback(*args, **kwargs)
+           │         │       └ {'dry_run': None}
+           │         └ ()
+           └ <function run at 0x000001E5290A0D60>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\typer\main.py", line 703, in wrapper
+    return callback(**use_params)
+           │          └ {'dry_run': None}
+           └ <function run at 0x000001E52CA44680>
+
+  File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\main.py", line 42, in run
+    report = pipeline.run_all(dry_run=dry_run)
+             │        │               └ None
+             │        └ <function SegenPipeline.run_all at 0x000001E5373F4FE0>
+             └ <segen.pipeline.segen_pipeline.SegenPipeline object at 0x000001E53720FE00>
+
+  File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\pipeline\segen_pipeline.py", line 67, in run_all
+    result = self.run_single(pdf, dry_run=dry_run)
+             │    │          │            └ None
+             │    │          └ WindowsPath('data/pdfs/sin_procesar/RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf')
+             │    └ <function SegenPipeline.run_single at 0x000001E5373F5080>
+             └ <segen.pipeline.segen_pipeline.SegenPipeline object at 0x000001E53720FE00>
+
+> File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\pipeline\segen_pipeline.py", line 108, in run_single
+    written = self._writer.write(record)
+              │    │       │     └ ParsedRecord(pdf_filename='RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf', fields={'resolucion_numero': '0001', 'objeto_comp...
+              │    │       └ <function ExcelWriter.write at 0x000001E535013C40>
+              │    └ <segen.writers.excel_writer.ExcelWriter object at 0x000001E5373A0980>
+              └ <segen.pipeline.segen_pipeline.SegenPipeline object at 0x000001E53720FE00>
+
+  File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\writers\excel_writer.py", line 46, in write
+    self._preview(record)
+    │    │        └ ParsedRecord(pdf_filename='RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf', fields={'resolucion_numero': '0001', 'objeto_comp...
+    │    └ <function ExcelWriter._preview at 0x000001E5373F4A40>
+    └ <segen.writers.excel_writer.ExcelWriter object at 0x000001E5373A0980>
+
+  File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\writers\excel_writer.py", line 109, in _preview
+    title=f"Extraccion: {record.pdf_filename}  ({record.time_op:.1f}s)",
+                         │      │                └ ParsedRecord(pdf_filename='RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf', fields={'resolucion_numero': '0001', 'objeto_comp...
+                         │      └ 'RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf'
+                         └ ParsedRecord(pdf_filename='RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf', fields={'resolucion_numero': '0001', 'objeto_comp...
+
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\pydantic\main.py", line 1026, in __getattr__
+    raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+                                 │                                          └ 'time_op'
+                                 └ ParsedRecord(pdf_filename='RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf', fields={'resolucion_numero': '0001', 'objeto_comp...
+
+AttributeError: 'ParsedRecord' object has no attribute 'time_op'
+2026-04-11 23:12:49 | INFO     | segen.pipeline.segen_pipeline:run_single:86 — ══ Iniciando: RES 02929 14 DIC 2022 T 377-S-2018.pdf ══
+2026-04-11 23:12:49 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pdfplumber en RES 02929 14 DIC 2022 T 377-S-2018.pdf
+2026-04-11 23:12:49 | INFO     | segen.extractors.pdfplumber_extractor:extract:82 — [pdfplumber] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 46 págs · 0 chars · 0 tablas
+2026-04-11 23:12:49 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pdfplumber insuficiente (0 chars). Probando siguiente...
+2026-04-11 23:12:49 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pymupdf en RES 02929 14 DIC 2022 T 377-S-2018.pdf
+2026-04-11 23:12:49 | INFO     | segen.extractors.pymupdf_extractor:extract:82 — [pymupdf] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 0 págs con texto · 0 chars
+2026-04-11 23:12:49 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pymupdf insuficiente (0 chars). Probando siguiente...
+2026-04-11 23:12:49 | INFO     | segen.extractors.tesseract_extractor:extract:61 — [tesseract] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 46 pags totales. Procesando 6 pags: [1, 2, 43, 44, 45, 46]
+2026-04-11 23:12:56 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 1: 2407 chars
+2026-04-11 23:13:03 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 2: 2420 chars
+2026-04-11 23:13:10 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 43: 2455 chars
+2026-04-11 23:13:18 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 44: 3651 chars
+2026-04-11 23:13:22 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 45: 935 chars
+2026-04-11 23:13:24 | WARNING  | segen.extractors.tesseract_extractor:extract:84 — [tesseract] Pag 46: sin texto
+2026-04-11 23:13:24 | INFO     | segen.extractors.tesseract_extractor:extract:88 — [tesseract] OK RES 02929 14 DIC 2022 T 377-S-2018.pdf: 5/6 pags con texto · 11934 chars totales
+2026-04-11 23:13:24 | WARNING  | segen.processors.field_parser:parse:70 — [parser] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 2 advertencia(s)
+  · Campo requerido no encontrado: 'fecha_sentencia'
+  · Campo requerido no encontrado: 'capital'
+2026-04-11 23:13:24 | ERROR    | segen.pipeline.segen_pipeline:run_single:119 — Error inesperado en RES 02929 14 DIC 2022 T 377-S-2018.pdf: 'ParsedRecord' object has no attribute 'time_op'
+Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+    import sys; from importlib import import_module; sys.argv = ['C:\\Users\\Acer\\AppData\\Local\\pypoetry\\Cache\\virtualenvs\\segen-xKwFoAuA-py3.13\\Scripts\\segen.cmd', 'run', '--dry-run']; sys.exit(import_module('segen.main').app())
+           │                          │              │   │                                                                                                                                        │   │    └ <function import_module at 0x000001E5290A1BC0>
+           │                          │              │   │                                                                                                                                        │   └ <built-in function exit>
+           │                          │              │   │                                                                                                                                        └ <module 'sys' (built-in)>
+           │                          │              │   └ ['C:\\Users\\Acer\\AppData\\Local\\pypoetry\\Cache\\virtualenvs\\segen-xKwFoAuA-py3.13\\Scripts\\segen.cmd', 'run', '--dry-run']
+           │                          │              └ <module 'sys' (built-in)>
+           │                          └ <function import_module at 0x000001E5290A1BC0>
+           └ <module 'sys' (built-in)>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\typer\main.py", line 321, in __call__
+    return get_command(self)(*args, **kwargs)
+           │           │      │       └ {}
+           │           │      └ ()
+           │           └ <typer.main.Typer object at 0x000001E52C9B7620>
+           └ <function get_command at 0x000001E52BA73BA0>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\click\core.py", line 1485, in __call__
+    return self.main(*args, **kwargs)
+           │    │     │       └ {}
+           │    │     └ ()
+           │    └ <function TyperGroup.main at 0x000001E52BA70180>
+           └ <TyperGroup segen>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\typer\core.py", line 728, in main
+    return _main(
+           └ <function _main at 0x000001E52BA5B2E0>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\typer\core.py", line 197, in _main
+    rv = self.invoke(ctx)
+         │    │      └ <click.core.Context object at 0x000001E52CA601A0>
+         │    └ <function Group.invoke at 0x000001E52B03A020>
+         └ <TyperGroup segen>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\click\core.py", line 1873, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+           │               │       │       │      └ <click.core.Context object at 0x000001E52CA4AFD0>
+           │               │       │       └ <function Command.invoke at 0x000001E52B038E00>
+           │               │       └ <TyperCommand run>
+           │               └ <click.core.Context object at 0x000001E52CA4AFD0>
+           └ <function Group.invoke.<locals>._process_result at 0x000001E52CA64180>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\click\core.py", line 1269, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           │   │      │    │           │   └ {'dry_run': None}
+           │   │      │    │           └ <click.core.Context object at 0x000001E52CA4AFD0>
+           │   │      │    └ <function run at 0x000001E5290A0D60>
+           │   │      └ <TyperCommand run>
+           │   └ <function Context.invoke at 0x000001E52B038040>
+           └ <click.core.Context object at 0x000001E52CA4AFD0>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\click\core.py", line 824, in invoke
+    return callback(*args, **kwargs)
+           │         │       └ {'dry_run': None}
+           │         └ ()
+           └ <function run at 0x000001E5290A0D60>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\typer\main.py", line 703, in wrapper
+    return callback(**use_params)
+           │          └ {'dry_run': None}
+           └ <function run at 0x000001E52CA44680>
+
+  File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\main.py", line 42, in run
+    report = pipeline.run_all(dry_run=dry_run)
+             │        │               └ None
+             │        └ <function SegenPipeline.run_all at 0x000001E5373F4FE0>
+             └ <segen.pipeline.segen_pipeline.SegenPipeline object at 0x000001E53720FE00>
+
+  File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\pipeline\segen_pipeline.py", line 67, in run_all
+    result = self.run_single(pdf, dry_run=dry_run)
+             │    │          │            └ None
+             │    │          └ WindowsPath('data/pdfs/sin_procesar/RES 02929 14 DIC 2022 T 377-S-2018.pdf')
+             │    └ <function SegenPipeline.run_single at 0x000001E5373F5080>
+             └ <segen.pipeline.segen_pipeline.SegenPipeline object at 0x000001E53720FE00>
+
+> File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\pipeline\segen_pipeline.py", line 108, in run_single
+    written = self._writer.write(record)
+              │    │       │     └ ParsedRecord(pdf_filename='RES 02929 14 DIC 2022 T 377-S-2018.pdf', fields={'resolucion_numero': '02929', 'objeto_compromiso'...
+              │    │       └ <function ExcelWriter.write at 0x000001E535013C40>
+              │    └ <segen.writers.excel_writer.ExcelWriter object at 0x000001E5373A0980>
+              └ <segen.pipeline.segen_pipeline.SegenPipeline object at 0x000001E53720FE00>
+
+  File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\writers\excel_writer.py", line 46, in write
+    self._preview(record)
+    │    │        └ ParsedRecord(pdf_filename='RES 02929 14 DIC 2022 T 377-S-2018.pdf', fields={'resolucion_numero': '02929', 'objeto_compromiso'...
+    │    └ <function ExcelWriter._preview at 0x000001E5373F4A40>
+    └ <segen.writers.excel_writer.ExcelWriter object at 0x000001E5373A0980>
+
+  File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\writers\excel_writer.py", line 109, in _preview
+    title=f"Extraccion: {record.pdf_filename}  ({record.time_op:.1f}s)",
+                         │      │                └ ParsedRecord(pdf_filename='RES 02929 14 DIC 2022 T 377-S-2018.pdf', fields={'resolucion_numero': '02929', 'objeto_compromiso'...
+                         │      └ 'RES 02929 14 DIC 2022 T 377-S-2018.pdf'
+                         └ ParsedRecord(pdf_filename='RES 02929 14 DIC 2022 T 377-S-2018.pdf', fields={'resolucion_numero': '02929', 'objeto_compromiso'...
+
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\pydantic\main.py", line 1026, in __getattr__
+    raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+                                 │                                          └ 'time_op'
+                                 └ ParsedRecord(pdf_filename='RES 02929 14 DIC 2022 T 377-S-2018.pdf', fields={'resolucion_numero': '02929', 'objeto_compromiso'...
+
+AttributeError: 'ParsedRecord' object has no attribute 'time_op'
+2026-04-11 23:17:28 | INFO     | segen.utils.logger:setup_logging:58 — Logging SEGEN inicializado.
+2026-04-11 23:17:30 | INFO     | segen.pipeline.segen_pipeline:run_single:82 — == Iniciando: RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf ==
+2026-04-11 23:17:30 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pdfplumber en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-11 23:17:30 | INFO     | segen.extractors.pdfplumber_extractor:extract:82 — [pdfplumber] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 12 págs · 0 chars · 0 tablas
+2026-04-11 23:17:30 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pdfplumber insuficiente (0 chars). Probando siguiente...
+2026-04-11 23:17:30 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pymupdf en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-11 23:17:30 | INFO     | segen.extractors.pymupdf_extractor:extract:82 — [pymupdf] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 0 págs con texto · 0 chars
+2026-04-11 23:17:30 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pymupdf insuficiente (0 chars). Probando siguiente...
+2026-04-11 23:17:32 | INFO     | segen.extractors.tesseract_extractor:extract:61 — [tesseract] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 12 pags totales. Procesando 6 pags: [1, 2, 9, 10, 11, 12]
+2026-04-11 23:17:40 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 1: 3202 chars
+2026-04-11 23:17:46 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 2: 2860 chars
+2026-04-11 23:17:51 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 9: 2216 chars
+2026-04-11 23:17:58 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 10: 3532 chars
+2026-04-11 23:18:03 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 11: 1385 chars
+2026-04-11 23:18:05 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 12: 3 chars
+2026-04-11 23:18:05 | INFO     | segen.extractors.tesseract_extractor:extract:88 — [tesseract] OK RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 6/6 pags con texto · 13277 chars totales
+2026-04-11 23:18:05 | WARNING  | segen.writers.excel_writer:write:65 — [writer] Duplicado omitido: RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-11 23:18:05 | INFO     | segen.pipeline.segen_pipeline:run_single:82 — == Iniciando: RES 02929 14 DIC 2022 T 377-S-2018.pdf ==
+2026-04-11 23:18:05 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pdfplumber en RES 02929 14 DIC 2022 T 377-S-2018.pdf
+2026-04-11 23:18:05 | INFO     | segen.extractors.pdfplumber_extractor:extract:82 — [pdfplumber] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 46 págs · 0 chars · 0 tablas
+2026-04-11 23:18:05 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pdfplumber insuficiente (0 chars). Probando siguiente...
+2026-04-11 23:18:05 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pymupdf en RES 02929 14 DIC 2022 T 377-S-2018.pdf
+2026-04-11 23:18:05 | INFO     | segen.extractors.pymupdf_extractor:extract:82 — [pymupdf] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 0 págs con texto · 0 chars
+2026-04-11 23:18:05 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pymupdf insuficiente (0 chars). Probando siguiente...
+2026-04-11 23:18:05 | INFO     | segen.extractors.tesseract_extractor:extract:61 — [tesseract] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 46 pags totales. Procesando 6 pags: [1, 2, 43, 44, 45, 46]
+2026-04-11 23:18:12 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 1: 2407 chars
+2026-04-11 23:18:19 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 2: 2420 chars
+2026-04-11 23:18:25 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 43: 2455 chars
+2026-04-11 23:18:33 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 44: 3651 chars
+2026-04-11 23:18:37 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 45: 935 chars
+2026-04-11 23:18:39 | WARNING  | segen.extractors.tesseract_extractor:extract:84 — [tesseract] Pag 46: sin texto
+2026-04-11 23:18:39 | INFO     | segen.extractors.tesseract_extractor:extract:88 — [tesseract] OK RES 02929 14 DIC 2022 T 377-S-2018.pdf: 5/6 pags con texto · 11934 chars totales
+2026-04-11 23:18:39 | WARNING  | segen.processors.field_parser:parse:95 — [parser] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 1 advertencia(s)
+  · Campo requerido no encontrado: 'fecha_sentencia'
+2026-04-11 23:18:39 | WARNING  | segen.writers.excel_writer:write:65 — [writer] Duplicado omitido: RES 02929 14 DIC 2022 T 377-S-2018.pdf
+2026-04-11 23:40:10 | INFO     | segen.utils.logger:setup_logging:58 — Logging SEGEN inicializado.
+2026-04-11 23:40:11 | INFO     | segen.pipeline.segen_pipeline:run_single:82 — == Iniciando: RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf ==
+2026-04-11 23:40:11 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pdfplumber en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-11 23:40:11 | INFO     | segen.extractors.pdfplumber_extractor:extract:82 — [pdfplumber] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 12 págs · 0 chars · 0 tablas
+2026-04-11 23:40:11 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pdfplumber insuficiente (0 chars). Probando siguiente...
+2026-04-11 23:40:11 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pymupdf en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-11 23:40:11 | INFO     | segen.extractors.pymupdf_extractor:extract:82 — [pymupdf] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 0 págs con texto · 0 chars
+2026-04-11 23:40:11 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pymupdf insuficiente (0 chars). Probando siguiente...
+2026-04-11 23:40:12 | INFO     | segen.extractors.tesseract_extractor:extract:61 — [tesseract] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 12 pags totales. Procesando 6 pags: [1, 2, 9, 10, 11, 12]
+2026-04-11 23:40:20 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 1: 3202 chars
+2026-04-11 23:40:26 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 2: 2860 chars
+2026-04-11 23:40:31 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 9: 2216 chars
+2026-04-11 23:40:39 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 10: 3532 chars
+2026-04-11 23:40:43 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 11: 1385 chars
+2026-04-11 23:40:45 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 12: 3 chars
+2026-04-11 23:40:45 | INFO     | segen.extractors.tesseract_extractor:extract:88 — [tesseract] OK RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 6/6 pags con texto · 13277 chars totales
+2026-04-11 23:40:45 | WARNING  | segen.processors.field_parser:parse:103 — [parser] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 1 advertencia(s)
+  · Campo requerido no encontrado: 'capital'
+2026-04-11 23:40:45 | WARNING  | segen.writers.excel_writer:write:65 — [writer] Duplicado omitido: RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-11 23:40:45 | INFO     | segen.pipeline.segen_pipeline:run_single:82 — == Iniciando: RES 02929 14 DIC 2022 T 377-S-2018.pdf ==
+2026-04-11 23:40:45 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pdfplumber en RES 02929 14 DIC 2022 T 377-S-2018.pdf
+2026-04-11 23:40:45 | INFO     | segen.extractors.pdfplumber_extractor:extract:82 — [pdfplumber] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 46 págs · 0 chars · 0 tablas
+2026-04-11 23:40:45 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pdfplumber insuficiente (0 chars). Probando siguiente...
+2026-04-11 23:40:45 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pymupdf en RES 02929 14 DIC 2022 T 377-S-2018.pdf
+2026-04-11 23:40:45 | INFO     | segen.extractors.pymupdf_extractor:extract:82 — [pymupdf] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 0 págs con texto · 0 chars
+2026-04-11 23:40:45 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pymupdf insuficiente (0 chars). Probando siguiente...
+2026-04-11 23:40:45 | INFO     | segen.extractors.tesseract_extractor:extract:61 — [tesseract] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 46 pags totales. Procesando 6 pags: [1, 2, 43, 44, 45, 46]
+2026-04-11 23:40:52 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 1: 2407 chars
+2026-04-11 23:40:59 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 2: 2420 chars
+2026-04-11 23:41:05 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 43: 2455 chars
+2026-04-11 23:41:13 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 44: 3651 chars
+2026-04-11 23:41:17 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 45: 935 chars
+2026-04-11 23:41:19 | WARNING  | segen.extractors.tesseract_extractor:extract:84 — [tesseract] Pag 46: sin texto
+2026-04-11 23:41:19 | INFO     | segen.extractors.tesseract_extractor:extract:88 — [tesseract] OK RES 02929 14 DIC 2022 T 377-S-2018.pdf: 5/6 pags con texto · 11934 chars totales
+2026-04-11 23:41:19 | WARNING  | segen.processors.field_parser:parse:103 — [parser] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 2 advertencia(s)
+  · Campo requerido no encontrado: 'fecha_sentencia'
+  · Campo requerido no encontrado: 'capital'
+2026-04-11 23:41:19 | WARNING  | segen.writers.excel_writer:write:65 — [writer] Duplicado omitido: RES 02929 14 DIC 2022 T 377-S-2018.pdf
+2026-04-11 23:43:42 | INFO     | segen.utils.logger:setup_logging:58 — Logging SEGEN inicializado.
+2026-04-11 23:43:43 | INFO     | segen.pipeline.segen_pipeline:run_single:82 — == Iniciando: RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf ==
+2026-04-11 23:43:43 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pdfplumber en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-11 23:43:43 | INFO     | segen.extractors.pdfplumber_extractor:extract:82 — [pdfplumber] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 12 págs · 0 chars · 0 tablas
+2026-04-11 23:43:43 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pdfplumber insuficiente (0 chars). Probando siguiente...
+2026-04-11 23:43:43 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pymupdf en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-11 23:43:43 | INFO     | segen.extractors.pymupdf_extractor:extract:82 — [pymupdf] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 0 págs con texto · 0 chars
+2026-04-11 23:43:43 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pymupdf insuficiente (0 chars). Probando siguiente...
+2026-04-11 23:43:44 | INFO     | segen.extractors.tesseract_extractor:extract:61 — [tesseract] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 12 pags totales. Procesando 6 pags: [1, 2, 9, 10, 11, 12]
+2026-04-11 23:43:54 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 1: 3202 chars
+2026-04-11 23:44:02 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 2: 2860 chars
+2026-04-11 23:44:09 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 9: 2216 chars
+2026-04-11 23:44:21 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 10: 3532 chars
+2026-04-11 23:44:27 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 11: 1385 chars
+2026-04-11 23:44:29 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 12: 3 chars
+2026-04-11 23:44:29 | INFO     | segen.extractors.tesseract_extractor:extract:88 — [tesseract] OK RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 6/6 pags con texto · 13277 chars totales
+2026-04-11 23:44:29 | WARNING  | segen.processors.field_parser:parse:103 — [parser] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 1 advertencia(s)
+  · Campo requerido no encontrado: 'capital'
+2026-04-11 23:44:29 | WARNING  | segen.writers.excel_writer:write:65 — [writer] Duplicado omitido: RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-11 23:44:29 | INFO     | segen.pipeline.segen_pipeline:run_single:82 — == Iniciando: RES 02929 14 DIC 2022 T 377-S-2018.pdf ==
+2026-04-11 23:44:29 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pdfplumber en RES 02929 14 DIC 2022 T 377-S-2018.pdf
+2026-04-11 23:44:29 | INFO     | segen.extractors.pdfplumber_extractor:extract:82 — [pdfplumber] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 46 págs · 0 chars · 0 tablas
+2026-04-11 23:44:29 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pdfplumber insuficiente (0 chars). Probando siguiente...
+2026-04-11 23:44:29 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pymupdf en RES 02929 14 DIC 2022 T 377-S-2018.pdf
+2026-04-11 23:44:29 | INFO     | segen.extractors.pymupdf_extractor:extract:82 — [pymupdf] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 0 págs con texto · 0 chars
+2026-04-11 23:44:29 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pymupdf insuficiente (0 chars). Probando siguiente...
+2026-04-11 23:44:29 | INFO     | segen.extractors.tesseract_extractor:extract:61 — [tesseract] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 46 pags totales. Procesando 6 pags: [1, 2, 43, 44, 45, 46]
+2026-04-11 23:44:40 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 1: 2414 chars
+2026-04-11 23:44:49 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 2: 2420 chars
+2026-04-11 23:44:58 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 43: 2455 chars
+2026-04-11 23:45:08 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 44: 3651 chars
+2026-04-11 23:45:13 | DEBUG    | segen.extractors.tesseract_extractor:extract:82 — [tesseract] Pag 45: 935 chars
+2026-04-11 23:45:16 | WARNING  | segen.extractors.tesseract_extractor:extract:84 — [tesseract] Pag 46: sin texto
+2026-04-11 23:45:16 | INFO     | segen.extractors.tesseract_extractor:extract:88 — [tesseract] OK RES 02929 14 DIC 2022 T 377-S-2018.pdf: 5/6 pags con texto · 11941 chars totales
+2026-04-11 23:45:16 | WARNING  | segen.processors.field_parser:parse:103 — [parser] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 2 advertencia(s)
+  · Campo requerido no encontrado: 'fecha_sentencia'
+  · Campo requerido no encontrado: 'capital'
+2026-04-11 23:45:16 | WARNING  | segen.writers.excel_writer:write:65 — [writer] Duplicado omitido: RES 02929 14 DIC 2022 T 377-S-2018.pdf

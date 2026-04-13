@@ -1,0 +1,309 @@
+2026-04-12 00:19:49 | INFO     | segen.utils.logger:setup_logging:58 — Logging SEGEN inicializado.
+2026-04-12 00:19:51 | INFO     | segen.pipeline.segen_pipeline:run_single:82 — == Iniciando: RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf ==
+2026-04-12 00:19:51 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pdfplumber en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-12 00:19:51 | INFO     | segen.extractors.pdfplumber_extractor:extract:82 — [pdfplumber] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 12 págs · 0 chars · 0 tablas
+2026-04-12 00:19:51 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pdfplumber insuficiente (0 chars). Probando siguiente...
+2026-04-12 00:19:51 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pymupdf en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-12 00:19:51 | INFO     | segen.extractors.pymupdf_extractor:extract:82 — [pymupdf] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 0 págs con texto · 0 chars
+2026-04-12 00:19:51 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pymupdf insuficiente (0 chars). Probando siguiente...
+2026-04-12 00:19:52 | INFO     | segen.extractors.tesseract_extractor:extract:52 — [tesseract] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 12 pags totales. Procesando 7 pags: [1, 2, 8, 9, 10, 11, 12]
+2026-04-12 00:20:00 | DEBUG    | segen.extractors.tesseract_extractor:extract:68 — [tesseract] Pag 1: 3202 chars
+2026-04-12 00:20:06 | DEBUG    | segen.extractors.tesseract_extractor:extract:68 — [tesseract] Pag 2: 2860 chars
+2026-04-12 00:20:12 | DEBUG    | segen.extractors.tesseract_extractor:extract:68 — [tesseract] Pag 8: 3045 chars
+2026-04-12 00:20:17 | DEBUG    | segen.extractors.tesseract_extractor:extract:68 — [tesseract] Pag 9: 2216 chars
+2026-04-12 00:20:25 | DEBUG    | segen.extractors.tesseract_extractor:extract:68 — [tesseract] Pag 10: 3532 chars
+2026-04-12 00:20:29 | DEBUG    | segen.extractors.tesseract_extractor:extract:68 — [tesseract] Pag 11: 1385 chars
+2026-04-12 00:20:30 | DEBUG    | segen.extractors.tesseract_extractor:extract:68 — [tesseract] Pag 12: 3 chars
+2026-04-12 00:20:30 | INFO     | segen.extractors.tesseract_extractor:extract:74 — [tesseract] OK RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 7/7 pags · 16335 chars
+2026-04-12 00:20:30 | WARNING  | segen.processors.field_parser:parse:109 — [parser] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 1 advertencia(s)
+  · Campo requerido no encontrado: 'capital'
+2026-04-12 00:20:30 | WARNING  | segen.writers.excel_writer:write:65 — [writer] Duplicado omitido: RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-12 00:20:30 | INFO     | segen.pipeline.segen_pipeline:run_single:82 — == Iniciando: RES 02929 14 DIC 2022 T 377-S-2018.pdf ==
+2026-04-12 00:20:30 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pdfplumber en RES 02929 14 DIC 2022 T 377-S-2018.pdf
+2026-04-12 00:20:31 | INFO     | segen.extractors.pdfplumber_extractor:extract:82 — [pdfplumber] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 46 págs · 0 chars · 0 tablas
+2026-04-12 00:20:31 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pdfplumber insuficiente (0 chars). Probando siguiente...
+2026-04-12 00:20:31 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pymupdf en RES 02929 14 DIC 2022 T 377-S-2018.pdf
+2026-04-12 00:20:31 | INFO     | segen.extractors.pymupdf_extractor:extract:82 — [pymupdf] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 0 págs con texto · 0 chars
+2026-04-12 00:20:31 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pymupdf insuficiente (0 chars). Probando siguiente...
+2026-04-12 00:20:31 | INFO     | segen.extractors.tesseract_extractor:extract:52 — [tesseract] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 46 pags totales. Procesando 7 pags: [1, 2, 42, 43, 44, 45, 46]
+2026-04-12 00:20:37 | DEBUG    | segen.extractors.tesseract_extractor:extract:68 — [tesseract] Pag 1: 2414 chars
+2026-04-12 00:20:45 | DEBUG    | segen.extractors.tesseract_extractor:extract:68 — [tesseract] Pag 2: 2420 chars
+2026-04-12 00:20:54 | DEBUG    | segen.extractors.tesseract_extractor:extract:68 — [tesseract] Pag 42: 3266 chars
+2026-04-12 00:21:00 | DEBUG    | segen.extractors.tesseract_extractor:extract:68 — [tesseract] Pag 43: 2455 chars
+2026-04-12 00:21:08 | DEBUG    | segen.extractors.tesseract_extractor:extract:68 — [tesseract] Pag 44: 3651 chars
+2026-04-12 00:21:12 | DEBUG    | segen.extractors.tesseract_extractor:extract:68 — [tesseract] Pag 45: 935 chars
+2026-04-12 00:21:14 | WARNING  | segen.extractors.tesseract_extractor:extract:70 — [tesseract] Pag 46: sin texto
+2026-04-12 00:21:14 | INFO     | segen.extractors.tesseract_extractor:extract:74 — [tesseract] OK RES 02929 14 DIC 2022 T 377-S-2018.pdf: 6/7 pags · 15221 chars
+2026-04-12 00:21:14 | WARNING  | segen.processors.field_parser:parse:109 — [parser] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 2 advertencia(s)
+  · Campo requerido no encontrado: 'fecha_sentencia'
+  · Campo requerido no encontrado: 'capital'
+2026-04-12 00:21:14 | WARNING  | segen.writers.excel_writer:write:65 — [writer] Duplicado omitido: RES 02929 14 DIC 2022 T 377-S-2018.pdf
+2026-04-12 12:20:10 | INFO     | segen.utils.logger:setup_logging:58 — Logging SEGEN inicializado.
+2026-04-12 12:20:13 | INFO     | segen.pipeline.segen_pipeline:run_single:82 — == Iniciando: RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf ==
+2026-04-12 12:20:13 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pdfplumber en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-12 12:20:13 | INFO     | segen.extractors.pdfplumber_extractor:extract:82 — [pdfplumber] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 12 págs · 0 chars · 0 tablas
+2026-04-12 12:20:13 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pdfplumber insuficiente (0 chars). Probando siguiente...
+2026-04-12 12:20:13 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pymupdf en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-12 12:20:13 | INFO     | segen.extractors.pymupdf_extractor:extract:82 — [pymupdf] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 0 págs con texto · 0 chars
+2026-04-12 12:20:13 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pymupdf insuficiente (0 chars). Probando siguiente...
+2026-04-12 12:20:16 | INFO     | segen.extractors.tesseract_extractor:extract:124 — [tesseract] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 12 pags totales. Procesando 7 pags: [1, 2, 8, 9, 10, 11, 12]
+2026-04-12 12:20:28 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 1: 3840 chars
+2026-04-12 12:20:34 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 2: 2752 chars
+2026-04-12 12:20:40 | DEBUG    | segen.extractors.tesseract_extractor:extract:162 — [tesseract] Pag 8: reintentando con PSM 6
+2026-04-12 12:20:44 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 8: 3091 chars
+2026-04-12 12:20:50 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 9: 2341 chars
+2026-04-12 12:20:57 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 10: 3549 chars
+2026-04-12 12:21:02 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 11: 1381 chars
+2026-04-12 12:21:04 | WARNING  | segen.extractors.tesseract_extractor:extract:181 — [tesseract] Pag 12: sin texto
+2026-04-12 12:21:04 | INFO     | segen.extractors.tesseract_extractor:extract:185 — [tesseract] OK RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 6/7 pags · 17032 chars
+2026-04-12 12:21:05 | INFO     | segen.writers.excel_writer:write:69 — [writer] Escribiendo en fila 2
+2026-04-12 12:21:05 | SUCCESS  | segen.writers.excel_writer:write:92 — [writer] Fila 2 guardada: RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf (51.2s)
+2026-04-12 12:21:05 | DEBUG    | segen.utils.file_mover:move_to_processed:38 — [mover] SHA-256 origen: c065028128248fe6… (RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf)
+2026-04-12 12:21:05 | SUCCESS  | segen.utils.file_mover:move_to_processed:59 — [mover] PDF movido correctamente → procesados/RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-12 12:21:05 | SUCCESS  | segen.pipeline.segen_pipeline:run_single:112 — Completado: RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf (51.2s)
+2026-04-12 12:21:05 | INFO     | segen.pipeline.segen_pipeline:run_single:82 — == Iniciando: RES 02929 14 DIC 2022 T 377-S-2018.pdf ==
+2026-04-12 12:21:05 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pdfplumber en RES 02929 14 DIC 2022 T 377-S-2018.pdf
+2026-04-12 12:21:05 | INFO     | segen.extractors.pdfplumber_extractor:extract:82 — [pdfplumber] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 46 págs · 0 chars · 0 tablas
+2026-04-12 12:21:05 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pdfplumber insuficiente (0 chars). Probando siguiente...
+2026-04-12 12:21:05 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pymupdf en RES 02929 14 DIC 2022 T 377-S-2018.pdf
+2026-04-12 12:21:05 | INFO     | segen.extractors.pymupdf_extractor:extract:82 — [pymupdf] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 0 págs con texto · 0 chars
+2026-04-12 12:21:05 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pymupdf insuficiente (0 chars). Probando siguiente...
+2026-04-12 12:21:05 | INFO     | segen.extractors.tesseract_extractor:extract:124 — [tesseract] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 46 pags totales. Procesando 7 pags: [1, 2, 42, 43, 44, 45, 46]
+2026-04-12 12:21:13 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 1: 2824 chars
+2026-04-12 12:21:19 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 2: 2367 chars
+2026-04-12 12:21:27 | DEBUG    | segen.extractors.tesseract_extractor:extract:162 — [tesseract] Pag 42: reintentando con PSM 6
+2026-04-12 12:21:33 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 42: 3286 chars
+2026-04-12 12:21:40 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 43: 2516 chars
+2026-04-12 12:21:47 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 44: 3651 chars
+2026-04-12 12:21:52 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 45: 1013 chars
+2026-04-12 12:21:54 | WARNING  | segen.extractors.tesseract_extractor:extract:181 — [tesseract] Pag 46: sin texto
+2026-04-12 12:21:54 | INFO     | segen.extractors.tesseract_extractor:extract:185 — [tesseract] OK RES 02929 14 DIC 2022 T 377-S-2018.pdf: 6/7 pags · 15737 chars
+2026-04-12 12:21:55 | INFO     | segen.writers.excel_writer:write:69 — [writer] Escribiendo en fila 2
+2026-04-12 12:21:55 | SUCCESS  | segen.writers.excel_writer:write:92 — [writer] Fila 2 guardada: RES 02929 14 DIC 2022 T 377-S-2018.pdf (49.8s)
+2026-04-12 12:21:55 | DEBUG    | segen.utils.file_mover:move_to_processed:38 — [mover] SHA-256 origen: 73947d093ed0b02a… (RES 02929 14 DIC 2022 T 377-S-2018.pdf)
+2026-04-12 12:21:55 | SUCCESS  | segen.utils.file_mover:move_to_processed:59 — [mover] PDF movido correctamente → procesados/RES 02929 14 DIC 2022 T 377-S-2018.pdf
+2026-04-12 12:21:55 | SUCCESS  | segen.pipeline.segen_pipeline:run_single:112 — Completado: RES 02929 14 DIC 2022 T 377-S-2018.pdf (49.8s)
+2026-04-12 13:17:53 | INFO     | segen.utils.logger:setup_logging:58 — Logging SEGEN inicializado.
+2026-04-12 13:18:47 | INFO     | segen.utils.logger:setup_logging:58 — Logging SEGEN inicializado.
+2026-04-12 13:18:48 | INFO     | segen.pipeline.segen_pipeline:run_single:82 — == Iniciando: RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf ==
+2026-04-12 13:18:48 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pdfplumber en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-12 13:18:48 | INFO     | segen.extractors.pdfplumber_extractor:extract:82 — [pdfplumber] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 12 págs · 0 chars · 0 tablas
+2026-04-12 13:18:48 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pdfplumber insuficiente (0 chars). Probando siguiente...
+2026-04-12 13:18:48 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pymupdf en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-12 13:18:48 | INFO     | segen.extractors.pymupdf_extractor:extract:82 — [pymupdf] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 0 págs con texto · 0 chars
+2026-04-12 13:18:48 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pymupdf insuficiente (0 chars). Probando siguiente...
+2026-04-12 13:18:49 | INFO     | segen.extractors.tesseract_extractor:extract:124 — [tesseract] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 12 pags totales. Procesando 7 pags: [1, 2, 8, 9, 10, 11, 12]
+2026-04-12 13:19:01 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 1: 3840 chars
+2026-04-12 13:19:11 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 2: 2752 chars
+2026-04-12 13:19:17 | DEBUG    | segen.extractors.tesseract_extractor:extract:162 — [tesseract] Pag 8: reintentando con PSM 6
+2026-04-12 13:19:21 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 8: 3091 chars
+2026-04-12 13:19:27 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 9: 2341 chars
+2026-04-12 13:19:34 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 10: 3549 chars
+2026-04-12 13:19:40 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 11: 1381 chars
+2026-04-12 13:19:42 | WARNING  | segen.extractors.tesseract_extractor:extract:181 — [tesseract] Pag 12: sin texto
+2026-04-12 13:19:42 | INFO     | segen.extractors.tesseract_extractor:extract:185 — [tesseract] OK RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 6/7 pags · 17032 chars
+2026-04-12 13:19:42 | DEBUG    | segen.processors.field_parser:_find_longest_name:344 — [parser] nombre_demandante: 16 candidatos, elegido 'JOSE OBDULIO SANCHEZ' (20 chars)
+2026-04-12 13:19:42 | INFO     | segen.writers.excel_writer:write:77 — [writer] Escribiendo en fila 2
+2026-04-12 13:19:42 | SUCCESS  | segen.writers.excel_writer:write:109 — [writer] Fila 2 guardada: RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf (54.2s)
+2026-04-12 13:19:42 | DEBUG    | segen.utils.file_mover:move_to_processed:38 — [mover] SHA-256 origen: c065028128248fe6… (RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf)
+2026-04-12 13:19:42 | SUCCESS  | segen.utils.file_mover:move_to_processed:59 — [mover] PDF movido correctamente → procesados/RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-12 13:19:42 | SUCCESS  | segen.pipeline.segen_pipeline:run_single:112 — Completado: RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf (54.2s)
+2026-04-12 13:19:42 | INFO     | segen.pipeline.segen_pipeline:run_single:82 — == Iniciando: RES 02929 14 DIC 2022 T 377-S-2018.pdf ==
+2026-04-12 13:19:42 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pdfplumber en RES 02929 14 DIC 2022 T 377-S-2018.pdf
+2026-04-12 13:19:43 | INFO     | segen.extractors.pdfplumber_extractor:extract:82 — [pdfplumber] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 46 págs · 0 chars · 0 tablas
+2026-04-12 13:19:43 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pdfplumber insuficiente (0 chars). Probando siguiente...
+2026-04-12 13:19:43 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pymupdf en RES 02929 14 DIC 2022 T 377-S-2018.pdf
+2026-04-12 13:19:43 | INFO     | segen.extractors.pymupdf_extractor:extract:82 — [pymupdf] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 0 págs con texto · 0 chars
+2026-04-12 13:19:43 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pymupdf insuficiente (0 chars). Probando siguiente...
+2026-04-12 13:19:43 | INFO     | segen.extractors.tesseract_extractor:extract:124 — [tesseract] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 46 pags totales. Procesando 7 pags: [1, 2, 42, 43, 44, 45, 46]
+2026-04-12 13:19:52 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 1: 2824 chars
+2026-04-12 13:19:59 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 2: 2367 chars
+2026-04-12 13:20:07 | DEBUG    | segen.extractors.tesseract_extractor:extract:162 — [tesseract] Pag 42: reintentando con PSM 6
+2026-04-12 13:20:15 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 42: 3286 chars
+2026-04-12 13:20:22 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 43: 2516 chars
+2026-04-12 13:20:29 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 44: 3651 chars
+2026-04-12 13:20:34 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 45: 1013 chars
+2026-04-12 13:20:37 | WARNING  | segen.extractors.tesseract_extractor:extract:181 — [tesseract] Pag 46: sin texto
+2026-04-12 13:20:37 | INFO     | segen.extractors.tesseract_extractor:extract:185 — [tesseract] OK RES 02929 14 DIC 2022 T 377-S-2018.pdf: 6/7 pags · 15737 chars
+2026-04-12 13:20:37 | DEBUG    | segen.processors.field_parser:_find_longest_name:344 — [parser] nombre_demandante: 14 candidatos, elegido 'IVAN FUENTES ALCALA' (19 chars)
+2026-04-12 13:20:37 | INFO     | segen.writers.excel_writer:write:77 — [writer] Escribiendo en fila 2
+2026-04-12 13:20:37 | SUCCESS  | segen.writers.excel_writer:write:109 — [writer] Fila 2 guardada: RES 02929 14 DIC 2022 T 377-S-2018.pdf (54.4s)
+2026-04-12 13:20:37 | DEBUG    | segen.utils.file_mover:move_to_processed:38 — [mover] SHA-256 origen: 73947d093ed0b02a… (RES 02929 14 DIC 2022 T 377-S-2018.pdf)
+2026-04-12 13:20:37 | SUCCESS  | segen.utils.file_mover:move_to_processed:59 — [mover] PDF movido correctamente → procesados/RES 02929 14 DIC 2022 T 377-S-2018.pdf
+2026-04-12 13:20:37 | SUCCESS  | segen.pipeline.segen_pipeline:run_single:112 — Completado: RES 02929 14 DIC 2022 T 377-S-2018.pdf (54.4s)
+2026-04-12 14:07:03 | INFO     | segen.utils.logger:setup_logging:58 — Logging SEGEN inicializado.
+2026-04-12 14:07:05 | INFO     | segen.pipeline.segen_pipeline:run_single:82 — == Iniciando: RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf ==
+2026-04-12 14:07:05 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pdfplumber en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-12 14:07:05 | INFO     | segen.extractors.pdfplumber_extractor:extract:82 — [pdfplumber] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 12 págs · 0 chars · 0 tablas
+2026-04-12 14:07:05 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pdfplumber insuficiente (0 chars). Probando siguiente...
+2026-04-12 14:07:05 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pymupdf en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-12 14:07:05 | INFO     | segen.extractors.pymupdf_extractor:extract:82 — [pymupdf] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 0 págs con texto · 0 chars
+2026-04-12 14:07:05 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pymupdf insuficiente (0 chars). Probando siguiente...
+2026-04-12 14:07:06 | INFO     | segen.extractors.tesseract_extractor:extract:124 — [tesseract] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 12 pags totales. Procesando 7 pags: [1, 2, 8, 9, 10, 11, 12]
+2026-04-12 14:07:16 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 1: 3847 chars
+2026-04-12 14:07:23 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 2: 2635 chars
+2026-04-12 14:07:29 | DEBUG    | segen.extractors.tesseract_extractor:extract:162 — [tesseract] Pag 8: reintentando con PSM 6
+2026-04-12 14:07:33 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 8: 3147 chars
+2026-04-12 14:07:38 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 9: 2339 chars
+2026-04-12 14:07:45 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 10: 3538 chars
+2026-04-12 14:07:49 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 11: 1355 chars
+2026-04-12 14:07:51 | WARNING  | segen.extractors.tesseract_extractor:extract:181 — [tesseract] Pag 12: sin texto
+2026-04-12 14:07:51 | INFO     | segen.extractors.tesseract_extractor:extract:185 — [tesseract] OK RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 6/7 pags · 16939 chars
+2026-04-12 14:07:51 | DEBUG    | segen.processors.field_parser:_find_longest_name:344 — [parser] nombre_demandante: 15 candidatos, elegido 'JOSE OBDULIO SANCHEZ' (20 chars)
+2026-04-12 14:07:51 | INFO     | segen.writers.excel_writer:write:77 — [writer] Escribiendo en fila 2
+2026-04-12 14:07:51 | ERROR    | segen.writers.excel_writer:write:119 — [writer] Error al escribir: [WinError 5] Acceso denegado: 'data\\datasets\\extrac_segen.tmp.xlsx' -> 'data\\datasets\\extrac_segen.xlsx'
+2026-04-12 14:07:51 | ERROR    | segen.pipeline.segen_pipeline:run_single:116 — Error inesperado en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: [WinError 5] Acceso denegado: 'data\\datasets\\extrac_segen.tmp.xlsx' -> 'data\\datasets\\extrac_segen.xlsx'
+Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+    import sys; from importlib import import_module; sys.argv = ['C:\\Users\\Acer\\AppData\\Local\\pypoetry\\Cache\\virtualenvs\\segen-xKwFoAuA-py3.13\\Scripts\\segen.cmd', 'run', '--dry-run']; sys.exit(import_module('segen.main').app())
+           │                          │              │   │                                                                                                                                        │   │    └ <function import_module at 0x0000028503631BC0>
+           │                          │              │   │                                                                                                                                        │   └ <built-in function exit>
+           │                          │              │   │                                                                                                                                        └ <module 'sys' (built-in)>
+           │                          │              │   └ ['C:\\Users\\Acer\\AppData\\Local\\pypoetry\\Cache\\virtualenvs\\segen-xKwFoAuA-py3.13\\Scripts\\segen.cmd', 'run', '--dry-run']
+           │                          │              └ <module 'sys' (built-in)>
+           │                          └ <function import_module at 0x0000028503631BC0>
+           └ <module 'sys' (built-in)>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\typer\main.py", line 321, in __call__
+    return get_command(self)(*args, **kwargs)
+           │           │      │       └ {}
+           │           │      └ ()
+           │           └ <typer.main.Typer object at 0x0000028506EF7620>
+           └ <function get_command at 0x0000028505FB3BA0>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\click\core.py", line 1485, in __call__
+    return self.main(*args, **kwargs)
+           │    │     │       └ {}
+           │    │     └ ()
+           │    └ <function TyperGroup.main at 0x0000028505FB0180>
+           └ <TyperGroup segen>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\typer\core.py", line 728, in main
+    return _main(
+           └ <function _main at 0x0000028505F9B2E0>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\typer\core.py", line 197, in _main
+    rv = self.invoke(ctx)
+         │    │      └ <click.core.Context object at 0x0000028506FA01A0>
+         │    └ <function Group.invoke at 0x00000285055BA020>
+         └ <TyperGroup segen>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\click\core.py", line 1873, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+           │               │       │       │      └ <click.core.Context object at 0x0000028506F8AFD0>
+           │               │       │       └ <function Command.invoke at 0x00000285055B8E00>
+           │               │       └ <TyperCommand run>
+           │               └ <click.core.Context object at 0x0000028506F8AFD0>
+           └ <function Group.invoke.<locals>._process_result at 0x0000028506FA4180>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\click\core.py", line 1269, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           │   │      │    │           │   └ {'dry_run': None}
+           │   │      │    │           └ <click.core.Context object at 0x0000028506F8AFD0>
+           │   │      │    └ <function run at 0x0000028503630D60>
+           │   │      └ <TyperCommand run>
+           │   └ <function Context.invoke at 0x00000285055B8040>
+           └ <click.core.Context object at 0x0000028506F8AFD0>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\click\core.py", line 824, in invoke
+    return callback(*args, **kwargs)
+           │         │       └ {'dry_run': None}
+           │         └ ()
+           └ <function run at 0x0000028503630D60>
+  File "C:\Users\Acer\AppData\Local\pypoetry\Cache\virtualenvs\segen-xKwFoAuA-py3.13\Lib\site-packages\typer\main.py", line 703, in wrapper
+    return callback(**use_params)
+           │          └ {'dry_run': None}
+           └ <function run at 0x0000028506F84680>
+
+  File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\main.py", line 42, in run
+    report = pipeline.run_all(dry_run=dry_run)
+             │        │               └ None
+             │        └ <function SegenPipeline.run_all at 0x0000028511939BC0>
+             └ <segen.pipeline.segen_pipeline.SegenPipeline object at 0x0000028511753E00>
+
+  File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\pipeline\segen_pipeline.py", line 67, in run_all
+    result = self.run_single(pdf, dry_run=dry_run)
+             │    │          │            └ None
+             │    │          └ WindowsPath('data/pdfs/sin_procesar/RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf')
+             │    └ <function SegenPipeline.run_single at 0x0000028511939C60>
+             └ <segen.pipeline.segen_pipeline.SegenPipeline object at 0x0000028511753E00>
+
+> File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\pipeline\segen_pipeline.py", line 105, in run_single
+    written = self._writer.write(record)
+              │    │       │     └ ParsedRecord(pdf_filename='RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf', fields={'fecha_sentencia': datetime.date(2023, 8,...
+              │    │       └ <function ExcelWriter.write at 0x0000028511939580>
+              │    └ <segen.writers.excel_writer.ExcelWriter object at 0x00000285118E8980>
+              └ <segen.pipeline.segen_pipeline.SegenPipeline object at 0x0000028511753E00>
+
+  File "C:\Users\Acer\OneDrive\Escritorio\Jose Dario Hernandez\PROYECTOS ML\segen\segen_proyecto\src\segen\writers\excel_writer.py", line 107, in write
+    os.replace(tmp_path, dataset)
+    │  │       │         └ WindowsPath('data/datasets/extrac_segen.xlsx')
+    │  │       └ WindowsPath('data/datasets/extrac_segen.tmp.xlsx')
+    │  └ <built-in function replace>
+    └ <module 'os' (frozen)>
+
+PermissionError: [WinError 5] Acceso denegado: 'data\\datasets\\extrac_segen.tmp.xlsx' -> 'data\\datasets\\extrac_segen.xlsx'
+2026-04-12 14:07:52 | INFO     | segen.pipeline.segen_pipeline:run_single:82 — == Iniciando: RES 02929 14 DIC 2022 T 377-S-2018.pdf ==
+2026-04-12 14:07:52 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pdfplumber en RES 02929 14 DIC 2022 T 377-S-2018.pdf
+2026-04-12 14:07:52 | INFO     | segen.extractors.pdfplumber_extractor:extract:82 — [pdfplumber] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 46 págs · 0 chars · 0 tablas
+2026-04-12 14:07:52 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pdfplumber insuficiente (0 chars). Probando siguiente...
+2026-04-12 14:07:52 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pymupdf en RES 02929 14 DIC 2022 T 377-S-2018.pdf
+2026-04-12 14:07:52 | INFO     | segen.extractors.pymupdf_extractor:extract:82 — [pymupdf] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 0 págs con texto · 0 chars
+2026-04-12 14:07:52 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pymupdf insuficiente (0 chars). Probando siguiente...
+2026-04-12 14:07:52 | INFO     | segen.extractors.tesseract_extractor:extract:124 — [tesseract] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 46 pags totales. Procesando 7 pags: [1, 2, 42, 43, 44, 45, 46]
+2026-04-12 14:07:59 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 1: 2839 chars
+2026-04-12 14:08:06 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 2: 2370 chars
+2026-04-12 14:08:14 | DEBUG    | segen.extractors.tesseract_extractor:extract:162 — [tesseract] Pag 42: reintentando con PSM 6
+2026-04-12 14:08:19 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 42: 3276 chars
+2026-04-12 14:08:25 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 43: 2526 chars
+2026-04-12 14:08:34 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 44: 3640 chars
+2026-04-12 14:08:38 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 45: 1067 chars
+2026-04-12 14:08:40 | WARNING  | segen.extractors.tesseract_extractor:extract:181 — [tesseract] Pag 46: sin texto
+2026-04-12 14:08:40 | INFO     | segen.extractors.tesseract_extractor:extract:185 — [tesseract] OK RES 02929 14 DIC 2022 T 377-S-2018.pdf: 6/7 pags · 15798 chars
+2026-04-12 14:08:40 | DEBUG    | segen.processors.field_parser:_find_longest_name:344 — [parser] nombre_demandante: 12 candidatos, elegido 'IVAN FUENTES ALCALA' (19 chars)
+2026-04-12 14:08:40 | INFO     | segen.writers.excel_writer:write:77 — [writer] Escribiendo en fila 2
+2026-04-12 14:08:40 | SUCCESS  | segen.writers.excel_writer:write:109 — [writer] Fila 2 guardada: RES 02929 14 DIC 2022 T 377-S-2018.pdf (48.2s)
+2026-04-12 14:08:40 | DEBUG    | segen.utils.file_mover:move_to_processed:38 — [mover] SHA-256 origen: 73947d093ed0b02a… (RES 02929 14 DIC 2022 T 377-S-2018.pdf)
+2026-04-12 14:08:40 | SUCCESS  | segen.utils.file_mover:move_to_processed:59 — [mover] PDF movido correctamente → procesados/RES 02929 14 DIC 2022 T 377-S-2018.pdf
+2026-04-12 14:08:40 | SUCCESS  | segen.pipeline.segen_pipeline:run_single:112 — Completado: RES 02929 14 DIC 2022 T 377-S-2018.pdf (48.2s)
+2026-04-12 14:09:48 | INFO     | segen.utils.logger:setup_logging:58 — Logging SEGEN inicializado.
+2026-04-12 14:09:49 | INFO     | segen.pipeline.segen_pipeline:run_single:82 — == Iniciando: RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf ==
+2026-04-12 14:09:49 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pdfplumber en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-12 14:09:49 | INFO     | segen.extractors.pdfplumber_extractor:extract:82 — [pdfplumber] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 12 págs · 0 chars · 0 tablas
+2026-04-12 14:09:49 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pdfplumber insuficiente (0 chars). Probando siguiente...
+2026-04-12 14:09:49 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pymupdf en RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-12 14:09:49 | INFO     | segen.extractors.pymupdf_extractor:extract:82 — [pymupdf] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 0 págs con texto · 0 chars
+2026-04-12 14:09:49 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pymupdf insuficiente (0 chars). Probando siguiente...
+2026-04-12 14:09:49 | INFO     | segen.extractors.tesseract_extractor:extract:124 — [tesseract] RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 12 pags totales. Procesando 7 pags: [1, 2, 8, 9, 10, 11, 12]
+2026-04-12 14:09:58 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 1: 3847 chars
+2026-04-12 14:10:05 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 2: 2635 chars
+2026-04-12 14:10:11 | DEBUG    | segen.extractors.tesseract_extractor:extract:162 — [tesseract] Pag 8: reintentando con PSM 6
+2026-04-12 14:10:15 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 8: 3147 chars
+2026-04-12 14:10:20 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 9: 2339 chars
+2026-04-12 14:10:27 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 10: 3538 chars
+2026-04-12 14:10:31 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 11: 1355 chars
+2026-04-12 14:10:33 | WARNING  | segen.extractors.tesseract_extractor:extract:181 — [tesseract] Pag 12: sin texto
+2026-04-12 14:10:33 | INFO     | segen.extractors.tesseract_extractor:extract:185 — [tesseract] OK RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf: 6/7 pags · 16939 chars
+2026-04-12 14:10:33 | DEBUG    | segen.processors.field_parser:_find_longest_name:344 — [parser] nombre_demandante: 15 candidatos, elegido 'JOSE OBDULIO SANCHEZ' (20 chars)
+2026-04-12 14:10:33 | INFO     | segen.writers.excel_writer:write:77 — [writer] Escribiendo en fila 2
+2026-04-12 14:10:33 | SUCCESS  | segen.writers.excel_writer:write:109 — [writer] Fila 2 guardada: RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf (44.5s)
+2026-04-12 14:10:33 | DEBUG    | segen.utils.file_mover:move_to_processed:38 — [mover] SHA-256 origen: c065028128248fe6… (RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf)
+2026-04-12 14:10:33 | SUCCESS  | segen.utils.file_mover:move_to_processed:59 — [mover] PDF movido correctamente → procesados/RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf
+2026-04-12 14:10:33 | SUCCESS  | segen.pipeline.segen_pipeline:run_single:112 — Completado: RES 0001 DEL 16-01-2025 Turno FDC-075-2024.pdf (44.5s)
+2026-04-12 14:10:33 | INFO     | segen.pipeline.segen_pipeline:run_single:82 — == Iniciando: RES 02929 14 DIC 2022 T 377-S-2018.pdf ==
+2026-04-12 14:10:33 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pdfplumber en RES 02929 14 DIC 2022 T 377-S-2018.pdf
+2026-04-12 14:10:33 | INFO     | segen.extractors.pdfplumber_extractor:extract:82 — [pdfplumber] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 46 págs · 0 chars · 0 tablas
+2026-04-12 14:10:33 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pdfplumber insuficiente (0 chars). Probando siguiente...
+2026-04-12 14:10:33 | DEBUG    | segen.extractors.extractor_factory:_auto_extract:51 — [auto] Probando pymupdf en RES 02929 14 DIC 2022 T 377-S-2018.pdf
+2026-04-12 14:10:33 | INFO     | segen.extractors.pymupdf_extractor:extract:82 — [pymupdf] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 0 págs con texto · 0 chars
+2026-04-12 14:10:33 | WARNING  | segen.extractors.extractor_factory:_auto_extract:59 — [auto] pymupdf insuficiente (0 chars). Probando siguiente...
+2026-04-12 14:10:33 | INFO     | segen.extractors.tesseract_extractor:extract:124 — [tesseract] RES 02929 14 DIC 2022 T 377-S-2018.pdf: 46 pags totales. Procesando 7 pags: [1, 2, 42, 43, 44, 45, 46]
+2026-04-12 14:10:40 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 1: 2839 chars
+2026-04-12 14:10:47 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 2: 2370 chars
+2026-04-12 14:10:54 | DEBUG    | segen.extractors.tesseract_extractor:extract:162 — [tesseract] Pag 42: reintentando con PSM 6
+2026-04-12 14:11:00 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 42: 3276 chars
+2026-04-12 14:11:06 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 43: 2526 chars
+2026-04-12 14:11:14 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 44: 3640 chars
+2026-04-12 14:11:19 | DEBUG    | segen.extractors.tesseract_extractor:extract:179 — [tesseract] Pag 45: 1067 chars
+2026-04-12 14:11:21 | WARNING  | segen.extractors.tesseract_extractor:extract:181 — [tesseract] Pag 46: sin texto
+2026-04-12 14:11:21 | INFO     | segen.extractors.tesseract_extractor:extract:185 — [tesseract] OK RES 02929 14 DIC 2022 T 377-S-2018.pdf: 6/7 pags · 15798 chars
+2026-04-12 14:11:21 | DEBUG    | segen.processors.field_parser:_find_longest_name:344 — [parser] nombre_demandante: 12 candidatos, elegido 'IVAN FUENTES ALCALA' (19 chars)
+2026-04-12 14:11:21 | INFO     | segen.writers.excel_writer:write:77 — [writer] Escribiendo en fila 2
+2026-04-12 14:11:21 | SUCCESS  | segen.writers.excel_writer:write:109 — [writer] Fila 2 guardada: RES 02929 14 DIC 2022 T 377-S-2018.pdf (47.4s)
+2026-04-12 14:11:21 | DEBUG    | segen.utils.file_mover:move_to_processed:38 — [mover] SHA-256 origen: 73947d093ed0b02a… (RES 02929 14 DIC 2022 T 377-S-2018.pdf)
+2026-04-12 14:11:21 | SUCCESS  | segen.utils.file_mover:move_to_processed:59 — [mover] PDF movido correctamente → procesados/RES 02929 14 DIC 2022 T 377-S-2018.pdf
+2026-04-12 14:11:21 | SUCCESS  | segen.pipeline.segen_pipeline:run_single:112 — Completado: RES 02929 14 DIC 2022 T 377-S-2018.pdf (47.4s)

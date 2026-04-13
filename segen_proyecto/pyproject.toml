@@ -1,0 +1,58 @@
+[tool.poetry]
+name = "segen"
+version = "0.1.0"
+description = "Sistema de Extracción y Gestión de Información de PDFs - SEGEN"
+authors = ["Externado University <datos@externado.edu.co>"]
+readme = "README.md"
+packages = [{ include = "segen", from = "src" }]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+pdfplumber = "^0.11"          # Extracción precisa de texto y tablas (sin IA)
+pymupdf = "^1.24"             # Fallback robusto y extracción de metadatos
+openpyxl = "^3.1"             # Lectura/escritura Excel sin sobreescritura
+typer = { version = "^0.12", extras = ["all"] }  # CLI profesional
+rich = "^13.7"                # Consola enriquecida y progress bar
+loguru = "^0.7"               # Logging elegante con rotación automática
+python-dotenv = "^1.0"        # Variables de entorno
+pydantic = "^2.7"             # Validación de datos extraídos
+pydantic-settings = "^2.3"    # Settings con validación
+python-dateutil = "^2.9"      # Parseo flexible de fechas
+ipykernel = "^7.2.0"
+
+[tool.poetry.group.ocr.dependencies]
+# Grupo opcional: solo si los PDFs son escaneados/imagen
+pytesseract = "^0.3"          # OCR local (requiere Tesseract instalado en SO)
+pillow = "^10.3"              # Procesamiento de imágenes para OCR
+opencv-python-headless = "^4.9"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.2"
+pytest-cov = "^5.0"
+pytest-mock = "^3.14"
+ruff = "^0.4"                 # Linter + formatter ultrarrápido
+mypy = "^1.10"
+pre-commit = "^3.7"
+
+[tool.poetry.scripts]
+segen = "segen.main:app"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = false
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--cov=segen --cov-report=term-missing -v"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
